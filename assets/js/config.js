@@ -25,68 +25,73 @@ window.SITE_CONFIG = {
     /** The Associated Guess (TAG) - unlocked via View all logs easter egg */
     tagWebsite: "https://theassociatedguess.com",
   },
-  /** Vault hub spotlights on /files/ and /files/prints/ (newest first). */
+  /** Archive home (/) - single hero spotlight. */
+  featuredReleaseHome: {
+    makerWorldId: 3680691,
+    pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
+    poster:
+      "/assets/catalog/classified/iu-led-light-sign-256-x-256-build-plate-version/gallery-01.png",
+    eyebrow: "New arrival",
+    tagline:
+      "IU LED light sign for a 256 mm build plate - desk, wall, or workshop badge with THEM 1947 glow.",
+    layout: "arrival",
+  },
+  /** Classified hub (/files/prints/) - newest drops only (capped). */
+  featuredReleasesMax: 5,
   featuredReleases: [
     {
-      makerWorldId: 3646125,
-      pathSlug: "them-1947-alien-greys-christmas-orniement-ufo",
+      makerWorldId: 3680691,
+      pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
       poster:
-        "/assets/catalog/classified/them-1947-alien-greys-christmas-orniement-ufo/gallery-01.png",
-      eyebrow: "Holiday drop",
-      tagline:
-        "Christmas UFO ornament - Greys meet the tree with a glowing saucer for shelves, workshops, and collectors.",
-      layout: "arrival",
-    },
-    {
-      makerWorldId: 3538408,
-      pathSlug: "them-1947-alien-greys-cup",
-      poster: "/assets/catalog/classified/them-1947-alien-greys-cup/gallery-01.png",
+        "/assets/catalog/classified/iu-led-light-sign-256-x-256-build-plate-version/gallery-01.png",
       eyebrow: "New arrival",
       tagline:
-        "THE ALIEN CUP - oversized Grey head mug with built-in handle for desks, kitchens, and UFO breaks.",
+        "IU LED light sign for a 256 mm build plate - wall, desk, or display-case lighting.",
     },
     {
-      makerWorldId: 3450569,
-      pathSlug: "5-foot-the-observer-them-1947-alien-greys",
+      makerWorldId: 3664423,
+      pathSlug: "santa-s-little-helper-christmas-ornament-alien",
       poster:
-        "/assets/catalog/classified/5-foot-the-observer-them-1947-alien-greys/featured-release.png",
-      eyebrow: "5 foot series",
+        "/assets/catalog/classified/santa-s-little-helper-christmas-ornament-alien/gallery-01.png",
+      eyebrow: "Holiday drop",
+      tagline: "Santa's Little Helper - Grey alien ornament for the tree or workshop shelf.",
+    },
+    {
+      makerWorldId: 3659699,
+      pathSlug: "frosty-and-the-little-grey-christmas-ornament-them",
+      poster:
+        "/assets/catalog/classified/frosty-and-the-little-grey-christmas-ornament-them/gallery-01.png",
+      eyebrow: "Holiday drop",
+      tagline: "Frosty and the Little Grey - snowman meets a Grey for seasonal displays.",
+    },
+    {
+      makerWorldId: 3659422,
+      pathSlug: "santa-s-little-grey-stocking-them-1947-alien-greys",
+      poster:
+        "/assets/catalog/classified/santa-s-little-grey-stocking-them-1947-alien-greys/gallery-01.png",
+      eyebrow: "Holiday drop",
+      tagline: "Santa's Little Grey stocking - hearth, mantle, or collector case accent.",
+    },
+    {
+      makerWorldId: 3646279,
+      pathSlug: "them-1947-alien-greys-christmas-ornament-ufo",
+      poster:
+        "/assets/catalog/classified/them-1947-alien-greys-christmas-ornament-ufo/gallery-01.png",
+      eyebrow: "Holiday drop",
       tagline:
-        "5 Foot THE OBSERVER - life-size Grey sentinel for displays, Halloween setups, and the THEM 1947 line.",
-    },
-    {
-      makerWorldId: 3446108,
-      pathSlug: "3-foot-roswell-them-1947-alien-greys",
-      eyebrow: "3 foot series",
-      tagline: "3 Foot Roswell - classic crash-site Grey scaled for the 3-foot THEM 1947 series.",
-    },
-    {
-      makerWorldId: 3396796,
-      pathSlug: "3-foot-series-the-aggressor-them-1947-alien-greys",
-      poster:
-        "/assets/catalog/classified/3-foot-series-the-aggressor-them-1947-alien-greys/featured-release.jpg",
-      eyebrow: "3 foot series",
-      tagline:
-        "3 Foot Series THE AGGRESSOR - battle-worn Grey display piece, scaled for the P1S-friendly 3-foot line.",
-    },
-    {
-      makerWorldId: 3259272,
-      pathSlug: "the-descender-them-1947-alien-greys-spaceship",
-      poster:
-        "/assets/catalog/classified/the-descender-them-1947-alien-greys-spaceship/featured-release.png",
-      eyebrow: "UFO craft",
-      tagline: "THE DESCENDER flying saucer - open ramp, landing gear, Greys-scale companion.",
+        "Christmas UFO ornament - glowing saucer Greys for shelves, workshops, and collectors.",
     },
   ],
-  /** Primary spotlight (first entry in featuredReleases). */
+  /** Primary spotlight for landing easter eggs (matches featuredReleaseHome). */
   featuredRelease: {
-    makerWorldId: 3646125,
-    pathSlug: "them-1947-alien-greys-christmas-orniement-ufo",
+    makerWorldId: 3680691,
+    pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
     poster:
-      "/assets/catalog/classified/them-1947-alien-greys-christmas-orniement-ufo/gallery-01.png",
-    eyebrow: "Holiday drop",
+      "/assets/catalog/classified/iu-led-light-sign-256-x-256-build-plate-version/gallery-01.png",
+    eyebrow: "New arrival",
     tagline:
-      "Christmas UFO ornament - Greys meet the tree with a glowing saucer for shelves, workshops, and collectors.",
+      "IU LED light sign for a 256 mm build plate - desk, wall, or workshop badge with THEM 1947 glow.",
+    layout: "arrival",
   },
   /** Lit Printz coozie companion - only shown on this case file. */
   litPrintzCollabRelease: {

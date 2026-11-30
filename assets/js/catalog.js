@@ -99,9 +99,19 @@ function renderCatalogGrid(vault) {
   return `<div class="mw-grid" role="list">${items.map(renderMwCard).join("")}</div>`;
 }
 
-function getFeaturedReleaseConfigs() {
+function getFeaturedReleaseConfigs(scope) {
+  if (scope === "home") {
+    const home =
+      window.SITE_CONFIG?.featuredReleaseHome ||
+      window.SITE_CONFIG?.featuredRelease;
+    return home ? [home] : [];
+  }
   const list = window.SITE_CONFIG?.featuredReleases;
-  if (Array.isArray(list) && list.length) return list;
+  const max = window.SITE_CONFIG?.featuredReleasesMax;
+  if (Array.isArray(list) && list.length) {
+    const capped = typeof max === "number" && max > 0 ? list.slice(0, max) : list;
+    return capped;
+  }
   const featured = window.SITE_CONFIG?.featuredRelease;
   return featured ? [featured] : [];
 }
@@ -213,8 +223,8 @@ function renderFeaturedCoozieRelease() {
   });
 }
 
-function renderFeaturedReleases() {
-  const configs = getFeaturedReleaseConfigs();
+function renderFeaturedReleases(scope) {
+  const configs = getFeaturedReleaseConfigs(scope);
   if (!configs.length) return "";
 
   const cards = [];
@@ -225,15 +235,10 @@ function renderFeaturedReleases() {
   }
   if (!cards.length) return "";
 
-  const primaryArrival = configs[0]?.layout === "arrival";
+  const primaryArrival = scope === "home" && configs[0]?.layout === "arrival";
   const wrapperClass = primaryArrival && cards.length === 1
     ? "vault-featured-releases vault-featured-releases--arrival reveal"
     : "vault-featured-releases reveal";
-
-  if (primaryArrival && cards.length > 1) {
-    return `<div class="vault-featured-releases vault-featured-releases--arrival reveal">${cards[0]}</div>
-    <div class="vault-featured-releases reveal">${cards.slice(1).join("")}</div>`;
-  }
 
   return `<div class="${wrapperClass}">${cards.join("")}</div>`;
 }
@@ -255,7 +260,7 @@ function renderFilesHub() {
       <img src="/assets/brand/ufo-night.png" alt="" class="archive-hero-img" />
       <span class="classified-stamp classified-stamp-lg">Classified</span>
     </section>
-    ${renderFeaturedReleases()}
+    ${renderFeaturedReleases("home")}
     ${renderCommercialMembershipCta()}
     <section class="prints-category-grid reveal">
       <a class="prints-category-card" href="/files/prints/">
@@ -295,7 +300,7 @@ function renderCategoryPage({ vault, title, lede, extra = "" }) {
   const items = getCatalogItems(vault);
   const back = `<p class="print-back"><a href="/">&larr; Vault</a></p>`;
   const countLabel = `${items.length} listing${items.length === 1 ? "" : "s"}`;
-  const featured = vault === "classified" ? renderFeaturedReleases() : "";
+  const featured = vault === "classified" ? renderFeaturedReleases("prints") : "";
   return `${back}
     <header class="page-header reveal">
       <p class="pillar-eyebrow">THEM 1947</p>
