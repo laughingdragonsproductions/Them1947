@@ -1,11 +1,11 @@
 window.CATALOG_DATA = {
   "classifiedImage": "/assets/brand/classified-placeholder.png",
   "makerWorld": "https://makerworld.com/en/@user_935464230",
-  "pulledAt": "2026-11-26T19:28:35Z",
+  "pulledAt": "2026-11-30T23:12:03Z",
   "summary": {
-    "total": 51,
+    "total": 52,
     "classified": 37,
-    "declassified": 14
+    "declassified": 15
   },
   "items": [
     {
@@ -77,8 +77,8 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/2991422-them-1947-roswell-grey-disclosure-day-alien",
       "stats": {
-        "likes": 316,
-        "boosts": 707,
+        "likes": 317,
+        "boosts": 709,
         "downloads": 409,
         "prints": 141
       },
@@ -213,8 +213,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "7.2 h",
-              "weight": "186 g"
+              "printTime": "4.0 h",
+              "weight": "143 g"
             }
           }
         },
@@ -322,8 +322,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "7.2 h",
-                "weight": "186 g"
+                "printTime": "4.0 h",
+                "weight": "143 g"
               }
             }
           }
@@ -466,10 +466,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/2995237-them-1947-disclosure-alien-grey-the-aggressor",
       "stats": {
-        "likes": 509,
-        "boosts": 1205,
-        "downloads": 1380,
-        "prints": 648
+        "likes": 510,
+        "boosts": 1214,
+        "downloads": 1384,
+        "prints": 650
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-grey-the-aggressor/",
@@ -521,9 +521,9 @@ window.CATALOG_DATA = {
           "printTime": "10.3 h",
           "weight": "254 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 1262,
-          "printCount": 434,
-          "ratingCount": 39,
+          "downloadCount": 1265,
+          "printCount": 436,
+          "ratingCount": 40,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -610,8 +610,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "10.3 h",
-              "weight": "254 g"
+              "printTime": "6.8 h",
+              "weight": "226 g"
             }
           }
         },
@@ -639,9 +639,9 @@ window.CATALOG_DATA = {
             "printTime": "10.3 h",
             "weight": "254 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 1262,
-            "printCount": 434,
-            "ratingCount": 39,
+            "downloadCount": 1265,
+            "printCount": 436,
+            "ratingCount": 40,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -728,8 +728,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "10.3 h",
-                "weight": "254 g"
+                "printTime": "6.8 h",
+                "weight": "226 g"
               }
             }
           },
@@ -881,8 +881,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "3",
                 "infill": "15%",
-                "printTime": "10.8 h",
-                "weight": "268 g"
+                "printTime": "7.0 h",
+                "weight": "235 g"
               }
             }
           }
@@ -918,7 +918,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 137
+        "commentCount": 138
       },
       "caseFile": "002",
       "specimenLabel": "DISCLOSURE ALIEN GREY - THE AGGRESSOR"
@@ -935,10 +935,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3004535-them-1947-disclosure-alien-greys-their-leader",
       "stats": {
-        "likes": 2079,
-        "boosts": 5216,
-        "downloads": 3367,
-        "prints": 1459
+        "likes": 2086,
+        "boosts": 5245,
+        "downloads": 3393,
+        "prints": 1464
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-their-leader/",
@@ -981,8 +981,8 @@ window.CATALOG_DATA = {
           "printTime": "6.5 h",
           "weight": "171 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 5066,
-          "printCount": 1057,
+          "downloadCount": 5088,
+          "printCount": 1061,
           "ratingCount": 91,
           "byPrinter": {
             "P2S": {
@@ -1090,8 +1090,8 @@ window.CATALOG_DATA = {
             "printTime": "6.5 h",
             "weight": "171 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 5066,
-            "printCount": 1057,
+            "downloadCount": 5088,
+            "printCount": 1061,
             "ratingCount": 91,
             "byPrinter": {
               "P2S": {
@@ -1203,8 +1203,8 @@ window.CATALOG_DATA = {
             "printTime": "6.4 h",
             "weight": "165 g",
             "difficulty": "4.6 / 5",
-            "downloadCount": 957,
-            "printCount": 389,
+            "downloadCount": 961,
+            "printCount": 390,
             "ratingCount": 36,
             "byPrinter": {
               "P2S": {
@@ -1516,7 +1516,7 @@ window.CATALOG_DATA = {
         ],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 280
+        "commentCount": 281
       },
       "caseFile": "003",
       "specimenLabel": "DISCLOSURE ALIEN GREYS - THEIR LEADER"
@@ -1535,8 +1535,8 @@ window.CATALOG_DATA = {
       "stats": {
         "likes": 431,
         "boosts": 1147,
-        "downloads": 723,
-        "prints": 298
+        "downloads": 724,
+        "prints": 299
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-stalker/",
@@ -1586,8 +1586,8 @@ window.CATALOG_DATA = {
           "printTime": "8.7 h",
           "weight": "201 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 1347,
-          "printCount": 298,
+          "downloadCount": 1348,
+          "printCount": 299,
           "ratingCount": 32,
           "byPrinter": {
             "P2S": {
@@ -1740,8 +1740,8 @@ window.CATALOG_DATA = {
             "printTime": "8.7 h",
             "weight": "201 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 1347,
-            "printCount": 298,
+            "downloadCount": 1348,
+            "printCount": 299,
             "ratingCount": 32,
             "byPrinter": {
               "P2S": {
@@ -1908,10 +1908,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3009502-them-1947-disclosure-alien-greys-their-leader",
       "stats": {
-        "likes": 616,
-        "boosts": 1722,
-        "downloads": 897,
-        "prints": 464
+        "likes": 622,
+        "boosts": 1735,
+        "downloads": 909,
+        "prints": 469
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-their-leader-3009502/",
@@ -1956,8 +1956,8 @@ window.CATALOG_DATA = {
           "printTime": "6.5 h",
           "weight": "171 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 833,
-          "printCount": 367,
+          "downloadCount": 841,
+          "printCount": 372,
           "ratingCount": 46,
           "byPrinter": {
             "P2S": {
@@ -2037,8 +2037,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "6.5 h",
-              "weight": "171 g"
+              "printTime": "4.4 h",
+              "weight": "138 g"
             }
           }
         },
@@ -2065,8 +2065,8 @@ window.CATALOG_DATA = {
             "printTime": "6.5 h",
             "weight": "171 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 833,
-            "printCount": 367,
+            "downloadCount": 841,
+            "printCount": 372,
             "ratingCount": 46,
             "byPrinter": {
               "P2S": {
@@ -2146,8 +2146,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.5 h",
-                "weight": "171 g"
+                "printTime": "4.4 h",
+                "weight": "138 g"
               }
             }
           },
@@ -2178,7 +2178,7 @@ window.CATALOG_DATA = {
             "printTime": "5.1 h",
             "weight": "130 g",
             "difficulty": "2.3 / 5",
-            "downloadCount": 218,
+            "downloadCount": 219,
             "printCount": 41,
             "ratingCount": 4,
             "byPrinter": {
@@ -2299,8 +2299,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "5.1 h",
-                "weight": "130 g"
+                "printTime": "3.1 h",
+                "weight": "96 g"
               }
             }
           },
@@ -2326,7 +2326,7 @@ window.CATALOG_DATA = {
             "printTime": "6.7 h",
             "weight": "161 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 144,
+            "downloadCount": 147,
             "printCount": 60,
             "ratingCount": 13,
             "byPrinter": {
@@ -2407,8 +2407,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "10%",
-                "printTime": "6.7 h",
-                "weight": "161 g"
+                "printTime": "4.6 h",
+                "weight": "128 g"
               }
             }
           }
@@ -2462,9 +2462,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3012967-them-1947-disclosure-alien-greys-the-watcher",
       "stats": {
         "likes": 540,
-        "boosts": 1289,
-        "downloads": 1394,
-        "prints": 658
+        "boosts": 1295,
+        "downloads": 1403,
+        "prints": 663
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-watcher/",
@@ -2509,8 +2509,8 @@ window.CATALOG_DATA = {
           "printTime": "6.7 h",
           "weight": "190 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 1209,
-          "printCount": 422,
+          "downloadCount": 1216,
+          "printCount": 424,
           "ratingCount": 31,
           "byPrinter": {
             "P2S": {
@@ -2590,8 +2590,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "6.7 h",
-              "weight": "190 g"
+              "printTime": "4.8 h",
+              "weight": "166 g"
             }
           }
         },
@@ -2618,8 +2618,8 @@ window.CATALOG_DATA = {
             "printTime": "6.7 h",
             "weight": "190 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 1209,
-            "printCount": 422,
+            "downloadCount": 1216,
+            "printCount": 424,
             "ratingCount": 31,
             "byPrinter": {
               "P2S": {
@@ -2699,8 +2699,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.7 h",
-                "weight": "190 g"
+                "printTime": "4.8 h",
+                "weight": "166 g"
               }
             }
           },
@@ -2852,8 +2852,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.8 h",
-                "weight": "157 g"
+                "printTime": "5.3 h",
+                "weight": "133 g"
               }
             }
           },
@@ -2879,8 +2879,8 @@ window.CATALOG_DATA = {
             "printTime": "7.0 h",
             "weight": "179 g",
             "difficulty": "4.6 / 5",
-            "downloadCount": 248,
-            "printCount": 104,
+            "downloadCount": 250,
+            "printCount": 107,
             "ratingCount": 16,
             "byPrinter": {
               "P2S": {
@@ -2960,8 +2960,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "10%",
-                "printTime": "7.0 h",
-                "weight": "179 g"
+                "printTime": "5.2 h",
+                "weight": "153 g"
               }
             }
           }
@@ -3014,9 +3014,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3015809-them-1947-disclosure-alien-greys-the-night-crawler",
       "stats": {
-        "likes": 288,
-        "boosts": 723,
-        "downloads": 808,
+        "likes": 289,
+        "boosts": 727,
+        "downloads": 811,
         "prints": 314
       },
       "buyHref": null,
@@ -3067,7 +3067,7 @@ window.CATALOG_DATA = {
           "printTime": "8.2 h",
           "weight": "195 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 848,
+          "downloadCount": 849,
           "printCount": 269,
           "ratingCount": 41,
           "byPrinter": {
@@ -3188,8 +3188,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "8.2 h",
-              "weight": "195 g"
+              "printTime": "5.8 h",
+              "weight": "166 g"
             }
           }
         },
@@ -3221,7 +3221,7 @@ window.CATALOG_DATA = {
             "printTime": "8.2 h",
             "weight": "195 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 848,
+            "downloadCount": 849,
             "printCount": 269,
             "ratingCount": 41,
             "byPrinter": {
@@ -3342,8 +3342,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.2 h",
-                "weight": "195 g"
+                "printTime": "5.8 h",
+                "weight": "166 g"
               }
             }
           },
@@ -3374,7 +3374,7 @@ window.CATALOG_DATA = {
             "printTime": "7.5 h",
             "weight": "193 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 54,
+            "downloadCount": 56,
             "printCount": 31,
             "ratingCount": 2,
             "byPrinter": {
@@ -3495,8 +3495,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "7.5 h",
-                "weight": "193 g"
+                "printTime": "5.3 h",
+                "weight": "168 g"
               }
             }
           }
@@ -3550,8 +3550,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3019183-p1s-version-their-leader",
       "stats": {
         "likes": 120,
-        "boosts": 206,
-        "downloads": 150,
+        "boosts": 208,
+        "downloads": 153,
         "prints": 63
       },
       "buyHref": null,
@@ -3596,10 +3596,10 @@ window.CATALOG_DATA = {
           "supports": null,
           "printTime": "5.1 h",
           "weight": "130 g",
-          "difficulty": "3.7 / 5",
-          "downloadCount": 216,
+          "difficulty": "3.9 / 5",
+          "downloadCount": 219,
           "printCount": 63,
-          "ratingCount": 4,
+          "ratingCount": 5,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -3750,10 +3750,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "5.1 h",
             "weight": "130 g",
-            "difficulty": "3.7 / 5",
-            "downloadCount": 216,
+            "difficulty": "3.9 / 5",
+            "downloadCount": 219,
             "printCount": 63,
-            "ratingCount": 4,
+            "ratingCount": 5,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -3888,7 +3888,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 18
+        "commentCount": 19
       },
       "caseFile": "008",
       "specimenLabel": "P1S VERSION THEIR LEADER"
@@ -3906,9 +3906,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3019267-p1s-version-the-observer",
       "stats": {
         "likes": 137,
-        "boosts": 246,
-        "downloads": 219,
-        "prints": 128
+        "boosts": 247,
+        "downloads": 221,
+        "prints": 130
       },
       "buyHref": null,
       "href": "/files/prints/p1s-version-the-observer/",
@@ -3952,10 +3952,10 @@ window.CATALOG_DATA = {
           "supports": null,
           "printTime": "6.8 h",
           "weight": "157 g",
-          "difficulty": "4.6 / 5",
-          "downloadCount": 442,
-          "printCount": 128,
-          "ratingCount": 18,
+          "difficulty": "4.7 / 5",
+          "downloadCount": 444,
+          "printCount": 130,
+          "ratingCount": 19,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -4066,8 +4066,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "6.8 h",
-              "weight": "157 g"
+              "printTime": "5.3 h",
+              "weight": "133 g"
             },
             "P3C": {
               "buildPlates": 1,
@@ -4106,10 +4106,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "6.8 h",
             "weight": "157 g",
-            "difficulty": "4.6 / 5",
-            "downloadCount": 442,
-            "printCount": 128,
-            "ratingCount": 18,
+            "difficulty": "4.7 / 5",
+            "downloadCount": 444,
+            "printCount": 130,
+            "ratingCount": 19,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -4220,8 +4220,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.8 h",
-                "weight": "157 g"
+                "printTime": "5.3 h",
+                "weight": "133 g"
               },
               "P3C": {
                 "buildPlates": 1,
@@ -4237,7 +4237,7 @@ window.CATALOG_DATA = {
         "bom": [],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 37
+        "commentCount": 40
       },
       "caseFile": "009",
       "specimenLabel": "P1S VERSION THE OBSERVER"
@@ -4254,10 +4254,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3019900-them-1947-disclosure-alien-greys-k-a-r-l",
       "stats": {
-        "likes": 606,
-        "boosts": 1548,
-        "downloads": 874,
-        "prints": 222
+        "likes": 610,
+        "boosts": 1553,
+        "downloads": 881,
+        "prints": 224
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-k-a-r-l/",
@@ -4307,8 +4307,8 @@ window.CATALOG_DATA = {
           "printTime": "8.3 h",
           "weight": "200 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 1014,
-          "printCount": 217,
+          "downloadCount": 1019,
+          "printCount": 219,
           "ratingCount": 26,
           "byPrinter": {
             "P2S": {
@@ -4428,8 +4428,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "8.3 h",
-              "weight": "200 g"
+              "printTime": "4.7 h",
+              "weight": "144 g"
             }
           }
         },
@@ -4461,8 +4461,8 @@ window.CATALOG_DATA = {
             "printTime": "8.3 h",
             "weight": "200 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 1014,
-            "printCount": 217,
+            "downloadCount": 1019,
+            "printCount": 219,
             "ratingCount": 26,
             "byPrinter": {
               "P2S": {
@@ -4582,8 +4582,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.3 h",
-                "weight": "200 g"
+                "printTime": "4.7 h",
+                "weight": "144 g"
               }
             }
           }
@@ -4615,9 +4615,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3021877-them-1947-disclosure-alien-greys-the-experimenter",
       "stats": {
-        "likes": 469,
-        "boosts": 1110,
-        "downloads": 680,
+        "likes": 471,
+        "boosts": 1114,
+        "downloads": 683,
         "prints": 201
       },
       "buyHref": null,
@@ -4668,9 +4668,9 @@ window.CATALOG_DATA = {
           "printTime": "10.1 h",
           "weight": "215 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 676,
+          "downloadCount": 678,
           "printCount": 181,
-          "ratingCount": 20,
+          "ratingCount": 21,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -4789,8 +4789,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "10.1 h",
-              "weight": "215 g"
+              "printTime": "7.0 h",
+              "weight": "179 g"
             }
           }
         },
@@ -4822,9 +4822,9 @@ window.CATALOG_DATA = {
             "printTime": "10.1 h",
             "weight": "215 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 676,
+            "downloadCount": 678,
             "printCount": 181,
-            "ratingCount": 20,
+            "ratingCount": 21,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -4943,8 +4943,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "10.1 h",
-                "weight": "215 g"
+                "printTime": "7.0 h",
+                "weight": "179 g"
               }
             }
           },
@@ -5096,8 +5096,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "10.1 h",
-                "weight": "215 g"
+                "printTime": "7.0 h",
+                "weight": "179 g"
               }
             }
           }
@@ -5239,7 +5239,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 54
+        "commentCount": 55
       },
       "caseFile": "011",
       "specimenLabel": "DISCLOSURE ALIEN GREYS THE EXPERIMENTER"
@@ -5256,10 +5256,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3043821-3-foot-alien-observer-them-1947",
       "stats": {
-        "likes": 3959,
-        "boosts": 10079,
-        "downloads": 5531,
-        "prints": 4035
+        "likes": 3977,
+        "boosts": 10108,
+        "downloads": 5556,
+        "prints": 4054
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-alien-observer-them-1947/",
@@ -5316,7 +5316,7 @@ window.CATALOG_DATA = {
           "printTime": "47.4 h",
           "weight": "1846 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 193,
+          "downloadCount": 194,
           "printCount": 113,
           "ratingCount": 22,
           "byPrinter": {
@@ -5437,8 +5437,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "3",
               "infill": "4%",
-              "printTime": "47.4 h",
-              "weight": "1846 g"
+              "printTime": "43.9 h",
+              "weight": "1763 g"
             }
           }
         },
@@ -5470,7 +5470,7 @@ window.CATALOG_DATA = {
             "printTime": "47.4 h",
             "weight": "1846 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 193,
+            "downloadCount": 194,
             "printCount": 113,
             "ratingCount": 22,
             "byPrinter": {
@@ -5591,8 +5591,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "3",
                 "infill": "4%",
-                "printTime": "47.4 h",
-                "weight": "1846 g"
+                "printTime": "43.9 h",
+                "weight": "1763 g"
               }
             }
           },
@@ -5623,9 +5623,9 @@ window.CATALOG_DATA = {
             "printTime": "49.2 h",
             "weight": "1649 g",
             "difficulty": "5.0 / 5",
-            "downloadCount": 6932,
-            "printCount": 3696,
-            "ratingCount": 432,
+            "downloadCount": 6948,
+            "printCount": 3712,
+            "ratingCount": 436,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -5744,8 +5744,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "49.2 h",
-                "weight": "1649 g"
+                "printTime": "37.5 h",
+                "weight": "1539 g"
               }
             }
           },
@@ -6091,7 +6091,7 @@ window.CATALOG_DATA = {
             "printTime": "49.8 h",
             "weight": "1666 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 472,
+            "downloadCount": 474,
             "printCount": 241,
             "ratingCount": 21,
             "byPrinter": {
@@ -6212,8 +6212,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "49.8 h",
-                "weight": "1666 g"
+                "printTime": "39.6 h",
+                "weight": "1573 g"
               }
             }
           },
@@ -6244,8 +6244,8 @@ window.CATALOG_DATA = {
             "printTime": "48.7 h",
             "weight": "1627 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 9,
-            "printCount": 8,
+            "downloadCount": 11,
+            "printCount": 10,
             "ratingCount": 1,
             "byPrinter": {
               "P2S": {
@@ -6365,8 +6365,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "48.7 h",
-                "weight": "1627 g"
+                "printTime": "37.6 h",
+                "weight": "1520 g"
               }
             }
           }
@@ -6444,7 +6444,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 1382
+        "commentCount": 1388
       },
       "caseFile": "012",
       "specimenLabel": "3 FOOT ALIEN OBSERVER"
@@ -6461,9 +6461,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3067591-them-1947-disclosure-alien-greys-the-abductor",
       "stats": {
-        "likes": 538,
-        "boosts": 1333,
-        "downloads": 675,
+        "likes": 540,
+        "boosts": 1342,
+        "downloads": 678,
         "prints": 306
       },
       "buyHref": null,
@@ -6514,9 +6514,9 @@ window.CATALOG_DATA = {
           "printTime": "8.9 h",
           "weight": "232 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 786,
+          "downloadCount": 788,
           "printCount": 288,
-          "ratingCount": 30,
+          "ratingCount": 31,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -6635,8 +6635,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "8.9 h",
-              "weight": "232 g"
+              "printTime": "6.7 h",
+              "weight": "206 g"
             }
           }
         },
@@ -6668,9 +6668,9 @@ window.CATALOG_DATA = {
             "printTime": "8.9 h",
             "weight": "232 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 786,
+            "downloadCount": 788,
             "printCount": 288,
-            "ratingCount": 30,
+            "ratingCount": 31,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -6789,8 +6789,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.9 h",
-                "weight": "232 g"
+                "printTime": "6.7 h",
+                "weight": "206 g"
               }
             }
           },
@@ -6821,7 +6821,7 @@ window.CATALOG_DATA = {
             "printTime": "8.9 h",
             "weight": "232 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 44,
+            "downloadCount": 45,
             "printCount": 18,
             "ratingCount": 1,
             "byPrinter": {
@@ -6942,8 +6942,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.9 h",
-                "weight": "232 g"
+                "printTime": "6.7 h",
+                "weight": "206 g"
               }
             }
           }
@@ -7049,7 +7049,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 50
+        "commentCount": 51
       },
       "caseFile": "013",
       "specimenLabel": "DISCLOSURE ALIEN GREYS THE ABDUCTOR"
@@ -7066,9 +7066,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3073830-the-intimidator-them-1947-disclosure-alien-greys",
       "stats": {
-        "likes": 397,
-        "boosts": 959,
-        "downloads": 770,
+        "likes": 398,
+        "boosts": 967,
+        "downloads": 776,
         "prints": 549
       },
       "buyHref": null,
@@ -7123,7 +7123,7 @@ window.CATALOG_DATA = {
           "printTime": "10.0 h",
           "weight": "207 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 807,
+          "downloadCount": 810,
           "printCount": 241,
           "ratingCount": 32,
           "byPrinter": {
@@ -7277,7 +7277,7 @@ window.CATALOG_DATA = {
             "printTime": "10.0 h",
             "weight": "207 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 807,
+            "downloadCount": 810,
             "printCount": 241,
             "ratingCount": 32,
             "byPrinter": {
@@ -7430,7 +7430,7 @@ window.CATALOG_DATA = {
             "printTime": "52.6 h",
             "weight": "1437 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 606,
+            "downloadCount": 608,
             "printCount": 272,
             "ratingCount": 27,
             "byPrinter": {
@@ -7582,10 +7582,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "44.2 h",
             "weight": "1316 g",
-            "difficulty": "3.9 / 5",
-            "downloadCount": 72,
+            "difficulty": "4.1 / 5",
+            "downloadCount": 73,
             "printCount": 36,
-            "ratingCount": 5,
+            "ratingCount": 6,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 10,
@@ -7754,7 +7754,7 @@ window.CATALOG_DATA = {
         ],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 159
+        "commentCount": 160
       },
       "caseFile": "014",
       "specimenLabel": "THE INTIMIDATOR DISCLOSURE ALIEN GREYS"
@@ -7771,10 +7771,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3090735-3-foot-series-alien-leader-them-1947-alien-greys",
       "stats": {
-        "likes": 3116,
-        "boosts": 7982,
-        "downloads": 5024,
-        "prints": 3225
+        "likes": 3140,
+        "boosts": 8022,
+        "downloads": 5074,
+        "prints": 3252
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-series-alien-leader-them-1947-alien-greys/",
@@ -7819,9 +7819,9 @@ window.CATALOG_DATA = {
           "printTime": "36.5 h",
           "weight": "1439 g",
           "difficulty": "5.0 / 5",
-          "downloadCount": 5136,
-          "printCount": 2097,
-          "ratingCount": 252,
+          "downloadCount": 5164,
+          "printCount": 2117,
+          "ratingCount": 257,
           "byPrinter": {
             "P2S": {
               "buildPlates": 12,
@@ -7900,8 +7900,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "36.5 h",
-              "weight": "1439 g"
+              "printTime": "35.9 h",
+              "weight": "1377 g"
             }
           }
         },
@@ -7928,9 +7928,9 @@ window.CATALOG_DATA = {
             "printTime": "36.5 h",
             "weight": "1439 g",
             "difficulty": "5.0 / 5",
-            "downloadCount": 5136,
-            "printCount": 2097,
-            "ratingCount": 252,
+            "downloadCount": 5164,
+            "printCount": 2117,
+            "ratingCount": 257,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -8009,8 +8009,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "36.5 h",
-                "weight": "1439 g"
+                "printTime": "35.9 h",
+                "weight": "1377 g"
               }
             }
           },
@@ -8041,8 +8041,8 @@ window.CATALOG_DATA = {
             "printTime": "36.2 h",
             "weight": "1410 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 1494,
-            "printCount": 1057,
+            "downloadCount": 1500,
+            "printCount": 1062,
             "ratingCount": 125,
             "byPrinter": {
               "P2S": {
@@ -8162,8 +8162,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "36.2 h",
-                "weight": "1410 g"
+                "printTime": "35.2 h",
+                "weight": "1354 g"
               }
             }
           },
@@ -8221,8 +8221,8 @@ window.CATALOG_DATA = {
             "printTime": "47.6 h",
             "weight": "2267 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 59,
-            "printCount": 25,
+            "downloadCount": 60,
+            "printCount": 26,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -8362,11 +8362,11 @@ window.CATALOG_DATA = {
             "walls": "2",
             "infill": "5%",
             "supports": null,
-            "printTime": "35.1 h",
-            "weight": "1440 g",
+            "printTime": "41.0 h",
+            "weight": "1429 g",
             "difficulty": "3.7 / 5",
-            "downloadCount": 55,
-            "printCount": 29,
+            "downloadCount": 56,
+            "printCount": 30,
             "ratingCount": 4,
             "byPrinter": {
               "A2L": {
@@ -8390,8 +8390,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "35.1 h",
-                "weight": "1440 g"
+                "printTime": "41.0 h",
+                "weight": "1429 g"
               },
               "H2D": {
                 "buildPlates": 4,
@@ -8406,16 +8406,16 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "35.1 h",
-                "weight": "1440 g"
+                "printTime": "41.0 h",
+                "weight": "1429 g"
               },
               "H3C": {
                 "buildPlates": 4,
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "35.1 h",
-                "weight": "1440 g"
+                "printTime": "41.0 h",
+                "weight": "1429 g"
               }
             }
           }
@@ -8461,7 +8461,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 769
+        "commentCount": 774
       },
       "caseFile": "015",
       "specimenLabel": "3 FOOT SERIES ALIEN LEADER ALIEN GREYS"
@@ -8479,8 +8479,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3103043-shotgun-slugo-bullet-buddy",
       "stats": {
         "likes": 57,
-        "boosts": 105,
-        "downloads": 40,
+        "boosts": 106,
+        "downloads": 41,
         "prints": 13
       },
       "buyHref": "https://makerworld.com/en/models/3103043-shotgun-slugo-bullet-buddy"
@@ -8497,9 +8497,9 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3105620-shotgon-bucky-bullet-buddy",
       "stats": {
-        "likes": 40,
-        "boosts": 105,
-        "downloads": 48,
+        "likes": 41,
+        "boosts": 107,
+        "downloads": 50,
         "prints": 40
       },
       "buyHref": "https://makerworld.com/en/models/3105620-shotgon-bucky-bullet-buddy"
@@ -8517,7 +8517,7 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3109917-a-c-pete-bullet-buddy-fmj",
       "stats": {
         "likes": 18,
-        "boosts": 35,
+        "boosts": 36,
         "downloads": 15,
         "prints": 4
       },
@@ -8535,10 +8535,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3126566-medical-scientist-3-foot-experimenting-alien-grey",
       "stats": {
-        "likes": 1013,
-        "boosts": 2578,
-        "downloads": 1830,
-        "prints": 1441
+        "likes": 1021,
+        "boosts": 2601,
+        "downloads": 1855,
+        "prints": 1451
       },
       "buyHref": null,
       "href": "/files/prints/medical-scientist-3-foot-experimenting-alien-grey/",
@@ -8595,9 +8595,9 @@ window.CATALOG_DATA = {
           "printTime": "46.9 h",
           "weight": "1971 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 2438,
-          "printCount": 1293,
-          "ratingCount": 132,
+          "downloadCount": 2456,
+          "printCount": 1302,
+          "ratingCount": 134,
           "byPrinter": {
             "P2S": {
               "buildPlates": 11,
@@ -8716,8 +8716,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "5%",
-              "printTime": "46.9 h",
-              "weight": "1971 g"
+              "printTime": "45.8 h",
+              "weight": "1886 g"
             }
           }
         },
@@ -8749,9 +8749,9 @@ window.CATALOG_DATA = {
             "printTime": "46.9 h",
             "weight": "1971 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 2438,
-            "printCount": 1293,
-            "ratingCount": 132,
+            "downloadCount": 2456,
+            "printCount": 1302,
+            "ratingCount": 134,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 11,
@@ -8870,8 +8870,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "46.9 h",
-                "weight": "1971 g"
+                "printTime": "45.8 h",
+                "weight": "1886 g"
               }
             }
           },
@@ -8902,9 +8902,9 @@ window.CATALOG_DATA = {
             "printTime": "39.8 h",
             "weight": "1848 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 175,
-            "printCount": 147,
-            "ratingCount": 20,
+            "downloadCount": 179,
+            "printCount": 148,
+            "ratingCount": 21,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -9023,7 +9023,7 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "39.8 h",
+                "printTime": "44.6 h",
                 "weight": "1848 g"
               }
             }
@@ -9080,7 +9080,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 344
+        "commentCount": 347
       },
       "caseFile": "016",
       "specimenLabel": "MEDICAL SCIENTIST 3 FOOT EXPERIMENTING ALIEN GREY"
@@ -9097,10 +9097,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3149588-the-traveler-them-1947-alien-greys-multi-sizes",
       "stats": {
-        "likes": 627,
-        "boosts": 1446,
-        "downloads": 1027,
-        "prints": 767
+        "likes": 631,
+        "boosts": 1455,
+        "downloads": 1032,
+        "prints": 769
       },
       "buyHref": null,
       "href": "/files/prints/the-traveler-them-1947-alien-greys-multi-sizes/",
@@ -9150,7 +9150,7 @@ window.CATALOG_DATA = {
           "printTime": "4.1 h",
           "weight": "112 g",
           "difficulty": "4.6 / 5",
-          "downloadCount": 219,
+          "downloadCount": 221,
           "printCount": 121,
           "ratingCount": 18,
           "byPrinter": {
@@ -9304,7 +9304,7 @@ window.CATALOG_DATA = {
             "printTime": "4.1 h",
             "weight": "112 g",
             "difficulty": "4.6 / 5",
-            "downloadCount": 219,
+            "downloadCount": 221,
             "printCount": 121,
             "ratingCount": 18,
             "byPrinter": {
@@ -9456,7 +9456,7 @@ window.CATALOG_DATA = {
             "printTime": "38.1 h",
             "weight": "1559 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 832,
+            "downloadCount": 834,
             "printCount": 266,
             "ratingCount": 41,
             "byPrinter": {
@@ -9561,7 +9561,7 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "38.1 h",
+                "printTime": "38.5 h",
                 "weight": "1559 g"
               },
               "P3C": {
@@ -9686,8 +9686,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "52.3 h",
-                "weight": "2251 g"
+                "printTime": "49.7 h",
+                "weight": "2151 g"
               }
             }
           },
@@ -9719,8 +9719,8 @@ window.CATALOG_DATA = {
             "weight": "1621 g",
             "difficulty": "4.8 / 5",
             "downloadCount": 391,
-            "printCount": 280,
-            "ratingCount": 41,
+            "printCount": 282,
+            "ratingCount": 42,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 9,
@@ -9839,8 +9839,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "45.2 h",
-                "weight": "1621 g"
+                "printTime": "41.3 h",
+                "weight": "1546 g"
               }
             }
           },
@@ -10092,7 +10092,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 312
+        "commentCount": 313
       },
       "caseFile": "017",
       "specimenLabel": "THE TRAVELER ALIEN GREYS MULTI SIZES"
@@ -10111,8 +10111,8 @@ window.CATALOG_DATA = {
       "stats": {
         "likes": 39,
         "boosts": 76,
-        "downloads": 16,
-        "prints": 14
+        "downloads": 17,
+        "prints": 15
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-alien-greys-sign/",
@@ -10163,8 +10163,8 @@ window.CATALOG_DATA = {
           "printTime": "7.4 h",
           "weight": "154 g",
           "difficulty": "3.5 / 5",
-          "downloadCount": 41,
-          "printCount": 14,
+          "downloadCount": 42,
+          "printCount": 15,
           "ratingCount": 3,
           "byPrinter": {
             "P2S": {
@@ -10317,8 +10317,8 @@ window.CATALOG_DATA = {
             "printTime": "7.4 h",
             "weight": "154 g",
             "difficulty": "3.5 / 5",
-            "downloadCount": 41,
-            "printCount": 14,
+            "downloadCount": 42,
+            "printCount": 15,
             "ratingCount": 3,
             "byPrinter": {
               "P2S": {
@@ -10558,10 +10558,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3180528-5-foot-leader-them-1947-alien-greys",
       "stats": {
-        "likes": 355,
-        "boosts": 838,
-        "downloads": 675,
-        "prints": 288
+        "likes": 359,
+        "boosts": 850,
+        "downloads": 685,
+        "prints": 290
       },
       "buyHref": null,
       "href": "/files/prints/5-foot-leader-them-1947-alien-greys/",
@@ -10615,8 +10615,8 @@ window.CATALOG_DATA = {
           "printTime": "142.5 h",
           "weight": "4966 g",
           "difficulty": "4.5 / 5",
-          "downloadCount": 508,
-          "printCount": 135,
+          "downloadCount": 512,
+          "printCount": 136,
           "ratingCount": 13,
           "byPrinter": {
             "P2S": {
@@ -10712,8 +10712,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "4%",
-              "printTime": "142.5 h",
-              "weight": "4966 g"
+              "printTime": "111.0 h",
+              "weight": "4789 g"
             }
           }
         },
@@ -10742,8 +10742,8 @@ window.CATALOG_DATA = {
             "printTime": "142.5 h",
             "weight": "4966 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 508,
-            "printCount": 135,
+            "downloadCount": 512,
+            "printCount": 136,
             "ratingCount": 13,
             "byPrinter": {
               "P2S": {
@@ -10839,8 +10839,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "142.5 h",
-                "weight": "4966 g"
+                "printTime": "111.0 h",
+                "weight": "4789 g"
               }
             }
           },
@@ -10859,10 +10859,10 @@ window.CATALOG_DATA = {
             "walls": "2",
             "infill": "4%",
             "supports": null,
-            "printTime": "73.3 h",
-            "weight": "3812 g",
+            "printTime": "95.0 h",
+            "weight": "3803 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 247,
+            "downloadCount": 249,
             "printCount": 84,
             "ratingCount": 12,
             "byPrinter": {
@@ -10887,8 +10887,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "73.3 h",
-                "weight": "3812 g"
+                "printTime": "95.0 h",
+                "weight": "3803 g"
               },
               "H2D": {
                 "buildPlates": 9,
@@ -10903,8 +10903,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "73.3 h",
-                "weight": "3812 g"
+                "printTime": "95.0 h",
+                "weight": "3803 g"
               },
               "H3C": {
                 "buildPlates": 9,
@@ -10943,8 +10943,8 @@ window.CATALOG_DATA = {
             "printTime": "143.7 h",
             "weight": "4715 g",
             "difficulty": "4.1 / 5",
-            "downloadCount": 172,
-            "printCount": 74,
+            "downloadCount": 175,
+            "printCount": 75,
             "ratingCount": 6,
             "byPrinter": {
               "P2S": {
@@ -11064,8 +11064,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "143.7 h",
-                "weight": "4715 g"
+                "printTime": "122.4 h",
+                "weight": "4578 g"
               }
             }
           },
@@ -11086,10 +11086,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "79.7 h",
             "weight": "3393 g",
-            "difficulty": "0.0 / 5",
+            "difficulty": "2.1 / 5",
             "downloadCount": 1,
             "printCount": 1,
-            "ratingCount": 0,
+            "ratingCount": 1,
             "byPrinter": {
               "A2L": {
                 "buildPlates": 9,
@@ -11145,7 +11145,7 @@ window.CATALOG_DATA = {
         "bom": [],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 110
+        "commentCount": 112
       },
       "caseFile": "019",
       "specimenLabel": "5 FOOT LEADER ALIEN GREYS"
@@ -11162,10 +11162,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3195349-3-foot-night-crawler-them-1947-alien-greys",
       "stats": {
-        "likes": 251,
-        "boosts": 660,
-        "downloads": 503,
-        "prints": 398
+        "likes": 252,
+        "boosts": 668,
+        "downloads": 507,
+        "prints": 403
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-night-crawler-them-1947-alien-greys/",
@@ -11211,8 +11211,8 @@ window.CATALOG_DATA = {
           "printTime": "53.3 h",
           "weight": "1676 g",
           "difficulty": "4.5 / 5",
-          "downloadCount": 885,
-          "printCount": 365,
+          "downloadCount": 889,
+          "printCount": 369,
           "ratingCount": 31,
           "byPrinter": {
             "P2S": {
@@ -11365,8 +11365,8 @@ window.CATALOG_DATA = {
             "printTime": "53.3 h",
             "weight": "1676 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 885,
-            "printCount": 365,
+            "downloadCount": 889,
+            "printCount": 369,
             "ratingCount": 31,
             "byPrinter": {
               "P2S": {
@@ -11519,7 +11519,7 @@ window.CATALOG_DATA = {
             "weight": "1660 g",
             "difficulty": "2.1 / 5",
             "downloadCount": 88,
-            "printCount": 33,
+            "printCount": 34,
             "ratingCount": 1,
             "byPrinter": {
               "P2S": {
@@ -11717,9 +11717,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3200946-one-hit-wonder-them-1947-alien-greys-3-foot-and-10",
       "stats": {
         "likes": 272,
-        "boosts": 641,
-        "downloads": 422,
-        "prints": 309
+        "boosts": 642,
+        "downloads": 429,
+        "prints": 310
       },
       "buyHref": null,
       "href": "/files/prints/one-hit-wonder-them-1947-alien-greys-3-foot-and-10/",
@@ -11769,7 +11769,7 @@ window.CATALOG_DATA = {
           "printTime": "43.4 h",
           "weight": "1365 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 620,
+          "downloadCount": 626,
           "printCount": 235,
           "ratingCount": 23,
           "byPrinter": {
@@ -11923,7 +11923,7 @@ window.CATALOG_DATA = {
             "printTime": "43.4 h",
             "weight": "1365 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 620,
+            "downloadCount": 626,
             "printCount": 235,
             "ratingCount": 23,
             "byPrinter": {
@@ -12061,18 +12061,20 @@ window.CATALOG_DATA = {
               "X2D",
               "H2D Pro",
               "P1S",
-              "P1P"
+              "P1P",
+              "H3C",
+              "P3C"
             ],
             "buildPlates": 1,
             "layerHeight": "0.2",
             "walls": "2",
             "infill": "15%",
             "supports": null,
-            "printTime": "8.5 h",
-            "weight": "226 g",
+            "printTime": "8.4 h",
+            "weight": "219 g",
             "difficulty": "4.3 / 5",
-            "downloadCount": 185,
-            "printCount": 73,
+            "downloadCount": 186,
+            "printCount": 74,
             "ratingCount": 9,
             "byPrinter": {
               "P2S": {
@@ -12120,8 +12122,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.5 h",
-                "weight": "226 g"
+                "printTime": "8.4 h",
+                "weight": "219 g"
               },
               "X2D": {
                 "buildPlates": 1,
@@ -12154,6 +12156,22 @@ window.CATALOG_DATA = {
                 "infill": "15%",
                 "printTime": "12.2 h",
                 "weight": "255 g"
+              },
+              "H3C": {
+                "buildPlates": 1,
+                "layerHeight": "0.2",
+                "walls": "2",
+                "infill": "15%",
+                "printTime": "8.4 h",
+                "weight": "219 g"
+              },
+              "P3C": {
+                "buildPlates": 1,
+                "layerHeight": "0.2",
+                "walls": "2",
+                "infill": "15%",
+                "printTime": "8.4 h",
+                "weight": "219 g"
               }
             }
           },
@@ -12391,10 +12409,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3259272-the-descender-them-1947-alien-greys-spaceship",
       "stats": {
-        "likes": 424,
-        "boosts": 1002,
-        "downloads": 506,
-        "prints": 129
+        "likes": 429,
+        "boosts": 1035,
+        "downloads": 518,
+        "prints": 132
       },
       "buyHref": null,
       "href": "/files/prints/the-descender-them-1947-alien-greys-spaceship/",
@@ -12446,7 +12464,7 @@ window.CATALOG_DATA = {
           "printTime": "44.8 h",
           "weight": "893 g",
           "difficulty": "3.9 / 5",
-          "downloadCount": 200,
+          "downloadCount": 201,
           "printCount": 16,
           "ratingCount": 5,
           "byPrinter": {
@@ -12527,8 +12545,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "44.8 h",
-              "weight": "893 g"
+              "printTime": "14.7 h",
+              "weight": "551 g"
             }
           }
         },
@@ -12555,7 +12573,7 @@ window.CATALOG_DATA = {
             "printTime": "44.8 h",
             "weight": "893 g",
             "difficulty": "3.9 / 5",
-            "downloadCount": 200,
+            "downloadCount": 201,
             "printCount": 16,
             "ratingCount": 5,
             "byPrinter": {
@@ -12636,8 +12654,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "44.8 h",
-                "weight": "893 g"
+                "printTime": "14.7 h",
+                "weight": "551 g"
               }
             }
           },
@@ -12668,8 +12686,8 @@ window.CATALOG_DATA = {
             "printTime": "27.4 h",
             "weight": "669 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 331,
-            "printCount": 76,
+            "downloadCount": 336,
+            "printCount": 79,
             "ratingCount": 9,
             "byPrinter": {
               "P2S": {
@@ -12789,8 +12807,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "27.4 h",
-                "weight": "669 g"
+                "printTime": "11.9 h",
+                "weight": "472 g"
               }
             }
           },
@@ -12809,10 +12827,10 @@ window.CATALOG_DATA = {
             "walls": "2",
             "infill": "15%",
             "supports": null,
-            "printTime": "34.2 h",
-            "weight": "1039 g",
+            "printTime": "34.1 h",
+            "weight": "1014 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 56,
+            "downloadCount": 57,
             "printCount": 12,
             "ratingCount": 0,
             "byPrinter": {
@@ -12845,8 +12863,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "34.2 h",
-                "weight": "1039 g"
+                "printTime": "34.1 h",
+                "weight": "1014 g"
               },
               "H2D Pro": {
                 "buildPlates": 1,
@@ -12893,7 +12911,7 @@ window.CATALOG_DATA = {
             "printTime": "196.9 h",
             "weight": "10368 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 122,
+            "downloadCount": 124,
             "printCount": 24,
             "ratingCount": 3,
             "byPrinter": {
@@ -13080,7 +13098,7 @@ window.CATALOG_DATA = {
       "stats": {
         "likes": 10,
         "boosts": 24,
-        "downloads": 23,
+        "downloads": 25,
         "prints": 16
       },
       "buyHref": "https://makerworld.com/en/models/3259500-4500-style-carburetor-dust-cover-compat-dominator"
@@ -13097,10 +13115,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3288211-baby-roz-them-1947-alien-greys",
       "stats": {
-        "likes": 127,
-        "boosts": 301,
-        "downloads": 193,
-        "prints": 147
+        "likes": 128,
+        "boosts": 306,
+        "downloads": 196,
+        "prints": 149
       },
       "buyHref": null,
       "href": "/files/prints/baby-roz-them-1947-alien-greys/",
@@ -13155,9 +13173,9 @@ window.CATALOG_DATA = {
           "printTime": "8.6 h",
           "weight": "249 g",
           "difficulty": "4.5 / 5",
-          "downloadCount": 250,
-          "printCount": 124,
-          "ratingCount": 12,
+          "downloadCount": 252,
+          "printCount": 126,
+          "ratingCount": 13,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -13284,8 +13302,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "8.6 h",
-              "weight": "249 g"
+              "printTime": "4.0 h",
+              "weight": "185 g"
             }
           }
         },
@@ -13318,9 +13336,9 @@ window.CATALOG_DATA = {
             "printTime": "8.6 h",
             "weight": "249 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 250,
-            "printCount": 124,
-            "ratingCount": 12,
+            "downloadCount": 252,
+            "printCount": 126,
+            "ratingCount": 13,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -13447,8 +13465,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "8.6 h",
-                "weight": "249 g"
+                "printTime": "4.0 h",
+                "weight": "185 g"
               }
             }
           },
@@ -13480,7 +13498,7 @@ window.CATALOG_DATA = {
             "printTime": "1.6 h",
             "weight": "29 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 20,
+            "downloadCount": 21,
             "printCount": 13,
             "ratingCount": 0,
             "byPrinter": {
@@ -13609,8 +13627,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "1.6 h",
-                "weight": "29 g"
+                "printTime": "0.5 h",
+                "weight": "11 g"
               }
             }
           },
@@ -13762,8 +13780,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "20.6 h",
-                "weight": "755 g"
+                "printTime": "12.0 h",
+                "weight": "660 g"
               }
             }
           }
@@ -13789,7 +13807,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 25
+        "commentCount": 26
       },
       "caseFile": "023",
       "specimenLabel": "BABY ROZ ALIEN GREYS"
@@ -13806,9 +13824,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3309255-inflight-ufo-them-1947-alien-greys-flying-saucer",
       "stats": {
-        "likes": 159,
-        "boosts": 404,
-        "downloads": 227,
+        "likes": 164,
+        "boosts": 416,
+        "downloads": 230,
         "prints": 47
       },
       "buyHref": null,
@@ -13859,7 +13877,7 @@ window.CATALOG_DATA = {
           "printTime": "24.8 h",
           "weight": "782 g",
           "difficulty": "3.0 / 5",
-          "downloadCount": 279,
+          "downloadCount": 280,
           "printCount": 34,
           "ratingCount": 2,
           "byPrinter": {
@@ -14013,7 +14031,7 @@ window.CATALOG_DATA = {
             "printTime": "24.8 h",
             "weight": "782 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 279,
+            "downloadCount": 280,
             "printCount": 34,
             "ratingCount": 2,
             "byPrinter": {
@@ -14146,17 +14164,18 @@ window.CATALOG_DATA = {
               "H2S",
               "H2C",
               "H2D",
-              "H2D Pro"
+              "H2D Pro",
+              "H3C"
             ],
             "buildPlates": 1,
             "layerHeight": "0.2",
             "walls": "2",
             "infill": "2%",
             "supports": null,
-            "printTime": "35.2 h",
-            "weight": "846 g",
+            "printTime": "35.9 h",
+            "weight": "819 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 41,
+            "downloadCount": 42,
             "printCount": 11,
             "ratingCount": 1,
             "byPrinter": {
@@ -14189,8 +14208,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "2%",
-                "printTime": "35.2 h",
-                "weight": "846 g"
+                "printTime": "35.9 h",
+                "weight": "819 g"
               },
               "H2D Pro": {
                 "buildPlates": 1,
@@ -14199,6 +14218,14 @@ window.CATALOG_DATA = {
                 "infill": "2%",
                 "printTime": "33.2 h",
                 "weight": "840 g"
+              },
+              "H3C": {
+                "buildPlates": 1,
+                "layerHeight": "0.2",
+                "walls": "2",
+                "infill": "2%",
+                "printTime": "35.9 h",
+                "weight": "819 g"
               }
             }
           },
@@ -14229,7 +14256,7 @@ window.CATALOG_DATA = {
             "printTime": "45.5 h",
             "weight": "793 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 42,
+            "downloadCount": 43,
             "printCount": 2,
             "ratingCount": 1,
             "byPrinter": {
@@ -14417,9 +14444,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3315805-3-foot-series-the-abductor-1947-them-alien-greys",
       "stats": {
-        "likes": 146,
-        "boosts": 325,
-        "downloads": 224,
+        "likes": 149,
+        "boosts": 329,
+        "downloads": 226,
         "prints": 83
       },
       "buyHref": null,
@@ -14477,7 +14504,7 @@ window.CATALOG_DATA = {
           "printTime": "93.2 h",
           "weight": "2936 g",
           "difficulty": "3.5 / 5",
-          "downloadCount": 262,
+          "downloadCount": 264,
           "printCount": 80,
           "ratingCount": 3,
           "byPrinter": {
@@ -14598,8 +14625,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "5%",
-              "printTime": "93.2 h",
-              "weight": "2936 g"
+              "printTime": "75.2 h",
+              "weight": "2852 g"
             }
           }
         },
@@ -14631,7 +14658,7 @@ window.CATALOG_DATA = {
             "printTime": "93.2 h",
             "weight": "2936 g",
             "difficulty": "3.5 / 5",
-            "downloadCount": 262,
+            "downloadCount": 264,
             "printCount": 80,
             "ratingCount": 3,
             "byPrinter": {
@@ -14752,8 +14779,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "5%",
-                "printTime": "93.2 h",
-                "weight": "2936 g"
+                "printTime": "75.2 h",
+                "weight": "2852 g"
               }
             }
           },
@@ -14961,10 +14988,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3322032-the-tracker-them-1947-alien-greys-multiple-sizes",
       "stats": {
-        "likes": 334,
-        "boosts": 873,
-        "downloads": 584,
-        "prints": 306
+        "likes": 340,
+        "boosts": 888,
+        "downloads": 592,
+        "prints": 310
       },
       "buyHref": null,
       "href": "/files/prints/the-tracker-them-1947-alien-greys-multiple-sizes/",
@@ -15014,9 +15041,9 @@ window.CATALOG_DATA = {
           "printTime": "8.0 h",
           "weight": "180 g",
           "difficulty": "4.4 / 5",
-          "downloadCount": 244,
+          "downloadCount": 246,
           "printCount": 88,
-          "ratingCount": 9,
+          "ratingCount": 10,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -15135,8 +15162,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "10%",
-              "printTime": "8.0 h",
-              "weight": "180 g"
+              "printTime": "5.4 h",
+              "weight": "151 g"
             }
           }
         },
@@ -15168,9 +15195,9 @@ window.CATALOG_DATA = {
             "printTime": "8.0 h",
             "weight": "180 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 244,
+            "downloadCount": 246,
             "printCount": 88,
-            "ratingCount": 9,
+            "ratingCount": 10,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -15289,8 +15316,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "10%",
-                "printTime": "8.0 h",
-                "weight": "180 g"
+                "printTime": "5.4 h",
+                "weight": "151 g"
               }
             }
           },
@@ -15321,9 +15348,9 @@ window.CATALOG_DATA = {
             "printTime": "63.0 h",
             "weight": "2056 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 374,
-            "printCount": 190,
-            "ratingCount": 12,
+            "downloadCount": 376,
+            "printCount": 193,
+            "ratingCount": 14,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -15442,8 +15469,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "63.0 h",
-                "weight": "2056 g"
+                "printTime": "50.8 h",
+                "weight": "1917 g"
               }
             }
           },
@@ -15474,8 +15501,8 @@ window.CATALOG_DATA = {
             "printTime": "109.8 h",
             "weight": "2478 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 7,
-            "printCount": 5,
+            "downloadCount": 8,
+            "printCount": 6,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -15595,8 +15622,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.16",
                 "walls": "3",
                 "infill": "8%",
-                "printTime": "109.8 h",
-                "weight": "2478 g"
+                "printTime": "87.5 h",
+                "weight": "2343 g"
               }
             }
           },
@@ -15627,7 +15654,7 @@ window.CATALOG_DATA = {
             "printTime": "131.4 h",
             "weight": "5753 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 53,
+            "downloadCount": 55,
             "printCount": 20,
             "ratingCount": 0,
             "byPrinter": {
@@ -15748,8 +15775,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "3%",
-                "printTime": "131.4 h",
-                "weight": "5753 g"
+                "printTime": "121.9 h",
+                "weight": "5585 g"
               }
             }
           }
@@ -15764,7 +15791,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 66
+        "commentCount": 69
       },
       "caseFile": "026",
       "specimenLabel": "THE TRACKER ALIEN GREYS MULTIPLE SIZES"
@@ -16174,8 +16201,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3368540-case-knife-stand",
       "stats": {
         "likes": 7,
-        "boosts": 17,
-        "downloads": 10,
+        "boosts": 19,
+        "downloads": 12,
         "prints": 8
       },
       "buyHref": "https://makerworld.com/en/models/3368540-case-knife-stand"
@@ -16192,9 +16219,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3396796-3-foot-series-the-aggressor-them-1947-alien-greys",
       "stats": {
-        "likes": 88,
-        "boosts": 196,
-        "downloads": 116,
+        "likes": 89,
+        "boosts": 199,
+        "downloads": 117,
         "prints": 40
       },
       "buyHref": null,
@@ -16252,7 +16279,7 @@ window.CATALOG_DATA = {
           "printTime": "81.2 h",
           "weight": "2071 g",
           "difficulty": "3.0 / 5",
-          "downloadCount": 149,
+          "downloadCount": 150,
           "printCount": 40,
           "ratingCount": 2,
           "byPrinter": {
@@ -16406,7 +16433,7 @@ window.CATALOG_DATA = {
             "printTime": "81.2 h",
             "weight": "2071 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 149,
+            "downloadCount": 150,
             "printCount": 40,
             "ratingCount": 2,
             "byPrinter": {
@@ -16595,7 +16622,7 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3441530-a-c-pierce-45-acp-hollow-point-bullet-buddy",
       "stats": {
         "likes": 12,
-        "boosts": 41,
+        "boosts": 45,
         "downloads": 14,
         "prints": 8
       },
@@ -16632,10 +16659,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3446108-3-foot-roswell-them-1947-alien-greys",
       "stats": {
-        "likes": 163,
-        "boosts": 384,
-        "downloads": 228,
-        "prints": 51
+        "likes": 168,
+        "boosts": 399,
+        "downloads": 233,
+        "prints": 53
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-roswell-them-1947-alien-greys/",
@@ -16681,10 +16708,10 @@ window.CATALOG_DATA = {
           "supports": null,
           "printTime": "44.9 h",
           "weight": "1637 g",
-          "difficulty": "4.1 / 5",
-          "downloadCount": 197,
-          "printCount": 51,
-          "ratingCount": 6,
+          "difficulty": "4.2 / 5",
+          "downloadCount": 201,
+          "printCount": 53,
+          "ratingCount": 7,
           "byPrinter": {
             "P2S": {
               "buildPlates": 6,
@@ -16808,10 +16835,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "44.9 h",
             "weight": "1637 g",
-            "difficulty": "4.1 / 5",
-            "downloadCount": 197,
-            "printCount": 51,
-            "ratingCount": 6,
+            "difficulty": "4.2 / 5",
+            "downloadCount": 201,
+            "printCount": 53,
+            "ratingCount": 7,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 6,
@@ -16943,7 +16970,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 16
+        "commentCount": 19
       },
       "caseFile": "029",
       "specimenLabel": "3 FOOT ROSWELL ALIEN GREYS"
@@ -16960,10 +16987,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3450569-5-foot-the-observer-them-1947-alien-greys",
       "stats": {
-        "likes": 133,
-        "boosts": 326,
-        "downloads": 216,
-        "prints": 50
+        "likes": 142,
+        "boosts": 347,
+        "downloads": 227,
+        "prints": 53
       },
       "buyHref": null,
       "href": "/files/prints/5-foot-the-observer-them-1947-alien-greys/",
@@ -17020,7 +17047,7 @@ window.CATALOG_DATA = {
           "printTime": "127.3 h",
           "weight": "4837 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 139,
+          "downloadCount": 144,
           "printCount": 40,
           "ratingCount": 0,
           "byPrinter": {
@@ -17174,7 +17201,7 @@ window.CATALOG_DATA = {
             "printTime": "127.3 h",
             "weight": "4837 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 139,
+            "downloadCount": 144,
             "printCount": 40,
             "ratingCount": 0,
             "byPrinter": {
@@ -17315,11 +17342,11 @@ window.CATALOG_DATA = {
             "walls": "3",
             "infill": "4%",
             "supports": null,
-            "printTime": "60.7 h",
-            "weight": "5015 g",
+            "printTime": "61.1 h",
+            "weight": "5001 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 77,
-            "printCount": 10,
+            "downloadCount": 83,
+            "printCount": 13,
             "ratingCount": 1,
             "byPrinter": {
               "A2L": {
@@ -17343,8 +17370,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.3",
                 "walls": "3",
                 "infill": "4%",
-                "printTime": "60.7 h",
-                "weight": "5015 g"
+                "printTime": "61.1 h",
+                "weight": "5001 g"
               },
               "H2D": {
                 "buildPlates": 8,
@@ -17359,8 +17386,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.3",
                 "walls": "3",
                 "infill": "4%",
-                "printTime": "60.7 h",
-                "weight": "5015 g"
+                "printTime": "61.1 h",
+                "weight": "5001 g"
               },
               "H3C": {
                 "buildPlates": 8,
@@ -17415,8 +17442,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3538408-them-1947-alien-greys-cup",
       "stats": {
         "likes": 46,
-        "boosts": 101,
-        "downloads": 28,
+        "boosts": 114,
+        "downloads": 34,
         "prints": 9
       },
       "buyHref": null,
@@ -17462,17 +17489,18 @@ window.CATALOG_DATA = {
             "X1 Carbon",
             "X1",
             "X1E",
-            "H3C"
+            "H3C",
+            "P3C"
           ],
           "buildPlates": 1,
           "layerHeight": "0.2",
           "walls": "2",
           "infill": "15%",
           "supports": null,
-          "printTime": "6.2 h",
-          "weight": "266 g",
+          "printTime": "6.0 h",
+          "weight": "261 g",
           "difficulty": "2.1 / 5",
-          "downloadCount": 28,
+          "downloadCount": 34,
           "printCount": 9,
           "ratingCount": 1,
           "byPrinter": {
@@ -17513,8 +17541,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "6.2 h",
-              "weight": "266 g"
+              "printTime": "6.0 h",
+              "weight": "261 g"
             },
             "H2D": {
               "buildPlates": 1,
@@ -17585,8 +17613,16 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "15%",
-              "printTime": "6.2 h",
-              "weight": "266 g"
+              "printTime": "6.0 h",
+              "weight": "261 g"
+            },
+            "P3C": {
+              "buildPlates": 1,
+              "layerHeight": "0.2",
+              "walls": "2",
+              "infill": "15%",
+              "printTime": "6.0 h",
+              "weight": "261 g"
             }
           }
         },
@@ -17607,17 +17643,18 @@ window.CATALOG_DATA = {
               "X1 Carbon",
               "X1",
               "X1E",
-              "H3C"
+              "H3C",
+              "P3C"
             ],
             "buildPlates": 1,
             "layerHeight": "0.2",
             "walls": "2",
             "infill": "15%",
             "supports": null,
-            "printTime": "6.2 h",
-            "weight": "266 g",
+            "printTime": "6.0 h",
+            "weight": "261 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 28,
+            "downloadCount": 34,
             "printCount": 9,
             "ratingCount": 1,
             "byPrinter": {
@@ -17658,8 +17695,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.2 h",
-                "weight": "266 g"
+                "printTime": "6.0 h",
+                "weight": "261 g"
               },
               "H2D": {
                 "buildPlates": 1,
@@ -17730,8 +17767,16 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "15%",
-                "printTime": "6.2 h",
-                "weight": "266 g"
+                "printTime": "6.0 h",
+                "weight": "261 g"
+              },
+              "P3C": {
+                "buildPlates": 1,
+                "layerHeight": "0.2",
+                "walls": "2",
+                "infill": "15%",
+                "printTime": "6.0 h",
+                "weight": "261 g"
               }
             }
           }
@@ -17780,7 +17825,7 @@ window.CATALOG_DATA = {
         "likes": 6,
         "boosts": 6,
         "downloads": 0,
-        "prints": 0
+        "prints": 1
       },
       "buyHref": "https://makerworld.com/en/models/3561212-sears-lantern-cooler-retro-logo-led-light"
     },
@@ -17796,10 +17841,10 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3574984-coleman-lantern-led-wall-light",
       "stats": {
-        "likes": 7,
+        "likes": 8,
         "boosts": 3,
-        "downloads": 3,
-        "prints": 0
+        "downloads": 4,
+        "prints": 1
       },
       "buyHref": "https://makerworld.com/en/models/3574984-coleman-lantern-led-wall-light"
     },
@@ -18033,10 +18078,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3646279-them-1947-alien-greys-christmas-ornament-ufo",
       "stats": {
-        "likes": 57,
-        "boosts": 133,
-        "downloads": 52,
-        "prints": 8
+        "likes": 63,
+        "boosts": 149,
+        "downloads": 65,
+        "prints": 10
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-alien-greys-christmas-ornament-ufo/",
@@ -18087,8 +18132,8 @@ window.CATALOG_DATA = {
           "printTime": "10.3 h",
           "weight": "213 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 52,
-          "printCount": 8,
+          "downloadCount": 65,
+          "printCount": 10,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -18250,8 +18295,8 @@ window.CATALOG_DATA = {
             "printTime": "10.3 h",
             "weight": "213 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 52,
-            "printCount": 8,
+            "downloadCount": 65,
+            "printCount": 10,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -18463,10 +18508,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3659422-santa-s-little-grey-stocking-them-1947-alien-greys",
       "stats": {
-        "likes": 10,
-        "boosts": 19,
-        "downloads": 10,
-        "prints": 1
+        "likes": 17,
+        "boosts": 31,
+        "downloads": 14,
+        "prints": 2
       },
       "buyHref": null,
       "href": "/files/prints/santa-s-little-grey-stocking-them-1947-alien-greys/",
@@ -18516,8 +18561,8 @@ window.CATALOG_DATA = {
           "printTime": "3.7 h",
           "weight": "117 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 10,
-          "printCount": 1,
+          "downloadCount": 14,
+          "printCount": 2,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -18670,8 +18715,8 @@ window.CATALOG_DATA = {
             "printTime": "3.7 h",
             "weight": "117 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 10,
-            "printCount": 1,
+            "downloadCount": 14,
+            "printCount": 2,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -18865,10 +18910,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3659699-frosty-and-the-little-grey-christmas-ornament-them",
       "stats": {
-        "likes": 16,
-        "boosts": 38,
-        "downloads": 12,
-        "prints": 1
+        "likes": 19,
+        "boosts": 44,
+        "downloads": 15,
+        "prints": 2
       },
       "buyHref": null,
       "href": "/files/prints/frosty-and-the-little-grey-christmas-ornament-them/",
@@ -18919,8 +18964,8 @@ window.CATALOG_DATA = {
           "printTime": "31.3 h",
           "weight": "502 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 12,
-          "printCount": 1,
+          "downloadCount": 15,
+          "printCount": 2,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -19082,8 +19127,8 @@ window.CATALOG_DATA = {
             "printTime": "31.3 h",
             "weight": "502 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 12,
-            "printCount": 1,
+            "downloadCount": 15,
+            "printCount": 2,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -19295,10 +19340,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3664423-santa-s-little-helper-christmas-ornament-alien",
       "stats": {
-        "likes": 12,
-        "boosts": 28,
-        "downloads": 11,
-        "prints": 0
+        "likes": 22,
+        "boosts": 59,
+        "downloads": 22,
+        "prints": 1
       },
       "buyHref": null,
       "href": "/files/prints/santa-s-little-helper-christmas-ornament-alien/",
@@ -19347,8 +19392,8 @@ window.CATALOG_DATA = {
           "printTime": "4.6 h",
           "weight": "130 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 11,
-          "printCount": 0,
+          "downloadCount": 22,
+          "printCount": 1,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -19492,8 +19537,8 @@ window.CATALOG_DATA = {
             "printTime": "4.6 h",
             "weight": "130 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 11,
-            "printCount": 0,
+            "downloadCount": 22,
+            "printCount": 1,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -19672,7 +19717,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 3
+        "commentCount": 4
       },
       "caseFile": "036",
       "specimenLabel": "SANTA'S LITTLE HELPER CHRISTMAS ORNAMENT ALIEN"
@@ -19690,9 +19735,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3680691-iu-led-light-sign-256-x-256-build-plate-version",
       "stats": {
         "likes": 0,
-        "boosts": 3,
-        "downloads": 1,
-        "prints": 0
+        "boosts": 4,
+        "downloads": 2,
+        "prints": 1
       },
       "buyHref": null,
       "href": "/files/prints/iu-led-light-sign-256-x-256-build-plate-version/",
@@ -19733,8 +19778,8 @@ window.CATALOG_DATA = {
           "printTime": "5.4 h",
           "weight": "256 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 1,
-          "printCount": 0,
+          "downloadCount": 2,
+          "printCount": 1,
           "ratingCount": 0,
           "byPrinter": {
             "A2L": {
@@ -19806,8 +19851,8 @@ window.CATALOG_DATA = {
             "printTime": "5.4 h",
             "weight": "256 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 1,
-            "printCount": 0,
+            "downloadCount": 2,
+            "printCount": 1,
             "ratingCount": 0,
             "byPrinter": {
               "A2L": {
@@ -19912,12 +19957,31 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3680753-iu-led-light-300-x-300-build-plate-version",
       "stats": {
+        "likes": 1,
+        "boosts": 1,
+        "downloads": 1,
+        "prints": 0
+      },
+      "buyHref": "https://makerworld.com/en/models/3680753-iu-led-light-300-x-300-build-plate-version"
+    },
+    {
+      "id": "mw-3694316",
+      "makerWorldId": 3694316,
+      "name": "J.C. Higgins Lantern-Style LED Wall Light 300x300",
+      "slug": "j-c-higgins-lantern-style-led-wall-light-300x300",
+      "pathSlug": "j-c-higgins-lantern-style-led-wall-light-300x300",
+      "blurb": "J.C. Higgins Lantern-Style LED Wall Light 300x300. Everyday 3D print. Download free on MakerWorld.",
+      "image": "/assets/catalog/declassified/j-c-higgins-lantern-style-led-wall-light-300x300.png",
+      "status": "declassified",
+      "vault": "declassified",
+      "makerWorldUrl": "https://makerworld.com/en/models/3694316-j-c-higgins-lantern-style-led-wall-light-300x300",
+      "stats": {
         "likes": 0,
         "boosts": 1,
         "downloads": 0,
         "prints": 0
       },
-      "buyHref": "https://makerworld.com/en/models/3680753-iu-led-light-300-x-300-build-plate-version"
+      "buyHref": "https://makerworld.com/en/models/3694316-j-c-higgins-lantern-style-led-wall-light-300x300"
     }
   ]
 };
