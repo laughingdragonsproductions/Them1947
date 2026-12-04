@@ -1,7 +1,7 @@
 window.CATALOG_DATA = {
   "classifiedImage": "/assets/brand/classified-placeholder.png",
   "makerWorld": "https://makerworld.com/en/@user_935464230",
-  "pulledAt": "2026-11-30T23:12:03Z",
+  "pulledAt": "2026-12-04T07:06:41Z",
   "summary": {
     "total": 52,
     "classified": 37,
@@ -77,10 +77,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/2991422-them-1947-roswell-grey-disclosure-day-alien",
       "stats": {
-        "likes": 317,
-        "boosts": 709,
-        "downloads": 409,
-        "prints": 141
+        "likes": 318,
+        "boosts": 713,
+        "downloads": 415,
+        "prints": 144
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-roswell-grey-disclosure-day-alien/",
@@ -132,8 +132,8 @@ window.CATALOG_DATA = {
           "printTime": "7.2 h",
           "weight": "186 g",
           "difficulty": "4.4 / 5",
-          "downloadCount": 472,
-          "printCount": 141,
+          "downloadCount": 478,
+          "printCount": 144,
           "ratingCount": 12,
           "byPrinter": {
             "P2S": {
@@ -241,8 +241,8 @@ window.CATALOG_DATA = {
             "printTime": "7.2 h",
             "weight": "186 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 472,
-            "printCount": 141,
+            "downloadCount": 478,
+            "printCount": 144,
             "ratingCount": 12,
             "byPrinter": {
               "P2S": {
@@ -330,114 +330,114 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/9c0843dc40074977a1243d7d9bb9099f/GRAY.png",
+            "image": "",
             "colorOptions": [
-              "Gray(30107)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864299&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864299&modelId=2991422"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/9c0843dc40074977a1243d7d9bb9099f/GRAY.png",
+            "image": "",
             "colorOptions": [
-              "Gray(30107)"
+              "Standard"
             ],
-            "priceFrom": "$9.09",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864293&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864293&modelId=2991422"
           },
           {
-            "name": "PLA Matte",
+            "name": "pla-matte",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/502359426c1c4e9687a7f921f741b623/Matte-Ash-Grey.png",
+            "image": "",
             "colorOptions": [
-              "Ash Gray (11102)"
+              "Standard"
             ],
-            "priceFrom": "$10.39",
-            "url": "https://us.store.bambulab.com/products/pla-matte?skr=yes&id=40489681813640&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-matte?id=40489681813640&modelId=2991422"
           },
           {
-            "name": "ASA",
+            "name": "asa-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/596088848a2b4665853f66fdaec41da1/black.png",
+            "image": "",
             "colorOptions": [
-              "Black (45101)"
+              "Standard"
             ],
-            "priceFrom": "$17.99",
-            "url": "https://us.store.bambulab.com/products/asa-filament?skr=yes&id=41227780817032&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/asa-filament?id=41227780817032&modelId=2991422"
           },
           {
-            "name": "ASA",
+            "name": "asa-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/969e2bd5b33c47fd9aeba00f7d81fd32/gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (45102)"
+              "Standard"
             ],
-            "priceFrom": "$17.99",
-            "url": "https://us.store.bambulab.com/products/asa-filament?skr=yes&id=41227780882568&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/asa-filament?id=41227780882568&modelId=2991422"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=2991422"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/62abf450b2a743a88c4108f520d44a23/697ef5c2066bf49f4df46a227b1a93c1_f2cca2e1-43ba-4d4d-b20c-832cfa099659.png",
+            "image": "",
             "colorOptions": [
-              "Glow Blue (15600)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487826568&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487826568&modelId=2991422"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$13.64",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=656734648064118792&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=656734648064118792&modelId=2991422"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$13.64",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=656734648064118798&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=656734648064118798&modelId=2991422"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980080&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980080&modelId=2991422"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980062&modelId=2991422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980062&modelId=2991422"
           }
         ],
         "attachments": [
@@ -466,10 +466,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/2995237-them-1947-disclosure-alien-grey-the-aggressor",
       "stats": {
-        "likes": 510,
-        "boosts": 1214,
-        "downloads": 1384,
-        "prints": 650
+        "likes": 512,
+        "boosts": 1218,
+        "downloads": 1390,
+        "prints": 653
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-grey-the-aggressor/",
@@ -521,9 +521,9 @@ window.CATALOG_DATA = {
           "printTime": "10.3 h",
           "weight": "254 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 1265,
-          "printCount": 436,
-          "ratingCount": 40,
+          "downloadCount": 1272,
+          "printCount": 439,
+          "ratingCount": 43,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -639,9 +639,9 @@ window.CATALOG_DATA = {
             "printTime": "10.3 h",
             "weight": "254 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 1265,
-            "printCount": 436,
-            "ratingCount": 40,
+            "downloadCount": 1272,
+            "printCount": 439,
+            "ratingCount": 43,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -889,24 +889,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980080&modelId=2995237"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980080&modelId=2995237"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980062&modelId=2995237"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980062&modelId=2995237"
           }
         ],
         "attachments": [
@@ -918,7 +918,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 138
+        "commentCount": 141
       },
       "caseFile": "002",
       "specimenLabel": "DISCLOSURE ALIEN GREY - THE AGGRESSOR"
@@ -935,10 +935,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3004535-them-1947-disclosure-alien-greys-their-leader",
       "stats": {
-        "likes": 2086,
-        "boosts": 5245,
-        "downloads": 3393,
-        "prints": 1464
+        "likes": 2091,
+        "boosts": 5268,
+        "downloads": 3419,
+        "prints": 1473
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-their-leader/",
@@ -981,9 +981,9 @@ window.CATALOG_DATA = {
           "printTime": "6.5 h",
           "weight": "171 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 5088,
-          "printCount": 1061,
-          "ratingCount": 91,
+          "downloadCount": 5109,
+          "printCount": 1066,
+          "ratingCount": 92,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -1090,9 +1090,9 @@ window.CATALOG_DATA = {
             "printTime": "6.5 h",
             "weight": "171 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 5088,
-            "printCount": 1061,
-            "ratingCount": 91,
+            "downloadCount": 5109,
+            "printCount": 1066,
+            "ratingCount": 92,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -1203,8 +1203,8 @@ window.CATALOG_DATA = {
             "printTime": "6.4 h",
             "weight": "165 g",
             "difficulty": "4.6 / 5",
-            "downloadCount": 961,
-            "printCount": 390,
+            "downloadCount": 965,
+            "printCount": 394,
             "ratingCount": 36,
             "byPrinter": {
               "P2S": {
@@ -1357,7 +1357,7 @@ window.CATALOG_DATA = {
             "printTime": "0.5 h",
             "weight": "19 g",
             "difficulty": "4.2 / 5",
-            "downloadCount": 46,
+            "downloadCount": 47,
             "printCount": 13,
             "ratingCount": 7,
             "byPrinter": {
@@ -1494,29 +1494,29 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40988815556744&modelId=3004535"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40988815556744&modelId=3004535"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3004535"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3004535"
           }
         ],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 281
+        "commentCount": 283
       },
       "caseFile": "003",
       "specimenLabel": "DISCLOSURE ALIEN GREYS - THEIR LEADER"
@@ -1534,9 +1534,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3004633-them-1947-disclosure-alien-greys-the-stalker",
       "stats": {
         "likes": 431,
-        "boosts": 1147,
-        "downloads": 724,
-        "prints": 299
+        "boosts": 1151,
+        "downloads": 729,
+        "prints": 300
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-stalker/",
@@ -1586,8 +1586,8 @@ window.CATALOG_DATA = {
           "printTime": "8.7 h",
           "weight": "201 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 1348,
-          "printCount": 299,
+          "downloadCount": 1353,
+          "printCount": 300,
           "ratingCount": 32,
           "byPrinter": {
             "P2S": {
@@ -1740,8 +1740,8 @@ window.CATALOG_DATA = {
             "printTime": "8.7 h",
             "weight": "201 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 1348,
-            "printCount": 299,
+            "downloadCount": 1353,
+            "printCount": 300,
             "ratingCount": 32,
             "byPrinter": {
               "P2S": {
@@ -1869,24 +1869,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980080&modelId=3004633"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980080&modelId=3004633"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980062&modelId=3004633"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980062&modelId=3004633"
           }
         ],
         "attachments": [],
@@ -1908,10 +1908,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3009502-them-1947-disclosure-alien-greys-their-leader",
       "stats": {
-        "likes": 622,
-        "boosts": 1735,
-        "downloads": 909,
-        "prints": 469
+        "likes": 625,
+        "boosts": 1746,
+        "downloads": 914,
+        "prints": 472
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-their-leader-3009502/",
@@ -1956,8 +1956,8 @@ window.CATALOG_DATA = {
           "printTime": "6.5 h",
           "weight": "171 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 841,
-          "printCount": 372,
+          "downloadCount": 846,
+          "printCount": 374,
           "ratingCount": 46,
           "byPrinter": {
             "P2S": {
@@ -2065,8 +2065,8 @@ window.CATALOG_DATA = {
             "printTime": "6.5 h",
             "weight": "171 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 841,
-            "printCount": 372,
+            "downloadCount": 846,
+            "printCount": 374,
             "ratingCount": 46,
             "byPrinter": {
               "P2S": {
@@ -2326,8 +2326,8 @@ window.CATALOG_DATA = {
             "printTime": "6.7 h",
             "weight": "161 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 147,
-            "printCount": 60,
+            "downloadCount": 148,
+            "printCount": 61,
             "ratingCount": 13,
             "byPrinter": {
               "P2S": {
@@ -2415,24 +2415,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980080&modelId=3009502"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980080&modelId=3009502"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980062&modelId=3009502"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980062&modelId=3009502"
           }
         ],
         "attachments": [
@@ -2461,10 +2461,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3012967-them-1947-disclosure-alien-greys-the-watcher",
       "stats": {
-        "likes": 540,
-        "boosts": 1295,
-        "downloads": 1403,
-        "prints": 663
+        "likes": 542,
+        "boosts": 1296,
+        "downloads": 1411,
+        "prints": 667
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-watcher/",
@@ -2509,8 +2509,8 @@ window.CATALOG_DATA = {
           "printTime": "6.7 h",
           "weight": "190 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 1216,
-          "printCount": 424,
+          "downloadCount": 1222,
+          "printCount": 428,
           "ratingCount": 31,
           "byPrinter": {
             "P2S": {
@@ -2618,8 +2618,8 @@ window.CATALOG_DATA = {
             "printTime": "6.7 h",
             "weight": "190 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 1216,
-            "printCount": 424,
+            "downloadCount": 1222,
+            "printCount": 428,
             "ratingCount": 31,
             "byPrinter": {
               "P2S": {
@@ -2731,7 +2731,7 @@ window.CATALOG_DATA = {
             "printTime": "6.8 h",
             "weight": "157 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 190,
+            "downloadCount": 191,
             "printCount": 135,
             "ratingCount": 11,
             "byPrinter": {
@@ -2881,7 +2881,7 @@ window.CATALOG_DATA = {
             "difficulty": "4.6 / 5",
             "downloadCount": 250,
             "printCount": 107,
-            "ratingCount": 16,
+            "ratingCount": 18,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -2968,24 +2968,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3012967"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3012967"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3012967"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3012967"
           }
         ],
         "attachments": [
@@ -2997,7 +2997,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 119
+        "commentCount": 121
       },
       "caseFile": "006",
       "specimenLabel": "DISCLOSURE ALIEN GREYS THE WATCHER"
@@ -3014,9 +3014,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3015809-them-1947-disclosure-alien-greys-the-night-crawler",
       "stats": {
-        "likes": 289,
-        "boosts": 727,
-        "downloads": 811,
+        "likes": 290,
+        "boosts": 729,
+        "downloads": 814,
         "prints": 314
       },
       "buyHref": null,
@@ -3374,7 +3374,7 @@ window.CATALOG_DATA = {
             "printTime": "7.5 h",
             "weight": "193 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 56,
+            "downloadCount": 58,
             "printCount": 31,
             "ratingCount": 2,
             "byPrinter": {
@@ -3503,24 +3503,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3015809"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3015809"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3015809"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3015809"
           }
         ],
         "attachments": [
@@ -3550,7 +3550,7 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3019183-p1s-version-their-leader",
       "stats": {
         "likes": 120,
-        "boosts": 208,
+        "boosts": 211,
         "downloads": 153,
         "prints": 63
       },
@@ -3905,7 +3905,7 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3019267-p1s-version-the-observer",
       "stats": {
-        "likes": 137,
+        "likes": 139,
         "boosts": 247,
         "downloads": 221,
         "prints": 130
@@ -4254,9 +4254,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3019900-them-1947-disclosure-alien-greys-k-a-r-l",
       "stats": {
-        "likes": 610,
-        "boosts": 1553,
-        "downloads": 881,
+        "likes": 611,
+        "boosts": 1559,
+        "downloads": 882,
         "prints": 224
       },
       "buyHref": null,
@@ -4307,7 +4307,7 @@ window.CATALOG_DATA = {
           "printTime": "8.3 h",
           "weight": "200 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 1019,
+          "downloadCount": 1020,
           "printCount": 219,
           "ratingCount": 26,
           "byPrinter": {
@@ -4461,7 +4461,7 @@ window.CATALOG_DATA = {
             "printTime": "8.3 h",
             "weight": "200 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 1019,
+            "downloadCount": 1020,
             "printCount": 219,
             "ratingCount": 26,
             "byPrinter": {
@@ -4615,10 +4615,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3021877-them-1947-disclosure-alien-greys-the-experimenter",
       "stats": {
-        "likes": 471,
-        "boosts": 1114,
-        "downloads": 683,
-        "prints": 201
+        "likes": 472,
+        "boosts": 1121,
+        "downloads": 686,
+        "prints": 204
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-experimenter/",
@@ -4668,8 +4668,8 @@ window.CATALOG_DATA = {
           "printTime": "10.1 h",
           "weight": "215 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 678,
-          "printCount": 181,
+          "downloadCount": 679,
+          "printCount": 183,
           "ratingCount": 21,
           "byPrinter": {
             "P2S": {
@@ -4822,8 +4822,8 @@ window.CATALOG_DATA = {
             "printTime": "10.1 h",
             "weight": "215 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 678,
-            "printCount": 181,
+            "downloadCount": 679,
+            "printCount": 183,
             "ratingCount": 21,
             "byPrinter": {
               "P2S": {
@@ -4975,8 +4975,8 @@ window.CATALOG_DATA = {
             "printTime": "10.1 h",
             "weight": "215 g",
             "difficulty": "3.7 / 5",
-            "downloadCount": 44,
-            "printCount": 17,
+            "downloadCount": 45,
+            "printCount": 18,
             "ratingCount": 4,
             "byPrinter": {
               "P2S": {
@@ -5104,124 +5104,124 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3021877"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40988815556744&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40988815556744&modelId=3021877"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40475106738312&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40475106738312&modelId=3021877"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/712a995a9cf94a76b1ec22d5c06378fb/6fdaecdc33b9371fb7c326d4bd52932b.png",
+            "image": "",
             "colorOptions": [
-              "Glow Yellow (15400)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487924872&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487924872&modelId=3021877"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/8ea96321809b43e18d06d1b13dba3371/5d4ad98b7e6fd7642323ef49163d8697_dc0d9844-1668-4026-b430-b3be661988d3.png",
+            "image": "",
             "colorOptions": [
-              "Glow Pink (15200)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487892104&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487892104&modelId=3021877"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/b852ee64945540208e55b588ee6e8e26/e40cbbf6e7fed96557d8e2be99e4b9cf_874f9392-3fe3-4c65-87cc-91b158674eb3.png",
+            "image": "",
             "colorOptions": [
-              "Glow Orange (15300)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487793800&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487793800&modelId=3021877"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/62abf450b2a743a88c4108f520d44a23/697ef5c2066bf49f4df46a227b1a93c1_f2cca2e1-43ba-4d4d-b20c-832cfa099659.png",
+            "image": "",
             "colorOptions": [
-              "Glow Blue (15600)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487826568&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487826568&modelId=3021877"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3021877"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$13.64",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=656734648064118798&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=656734648064118798&modelId=3021877"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$13.64",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=656734648064118792&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=656734648064118792&modelId=3021877"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/50dea15e68e94f0da6ccb2bc2e24e299/PLA_Tough_(2).jpg",
+            "image": "",
             "colorOptions": [
-              "Black (12104)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980080&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980080&modelId=3021877"
           },
           {
-            "name": "PLA Tough+",
+            "name": "pla-tough-upgrade",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/97120f6c0e31411bad7ebd94a1773531/PLA_Tough_(1).jpg",
+            "image": "",
             "colorOptions": [
-              "Gray (12105)"
+              "Standard"
             ],
-            "priceFrom": "$15.59",
-            "url": "https://us.store.bambulab.com/products/pla-tough-upgrade?skr=yes&id=624483921975980062&modelId=3021877"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-tough-upgrade?id=624483921975980062&modelId=3021877"
           }
         ],
         "attachments": [
@@ -5256,10 +5256,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3043821-3-foot-alien-observer-them-1947",
       "stats": {
-        "likes": 3977,
-        "boosts": 10108,
-        "downloads": 5556,
-        "prints": 4054
+        "likes": 3989,
+        "boosts": 10137,
+        "downloads": 5579,
+        "prints": 4067
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-alien-observer-them-1947/",
@@ -5316,8 +5316,8 @@ window.CATALOG_DATA = {
           "printTime": "47.4 h",
           "weight": "1846 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 194,
-          "printCount": 113,
+          "downloadCount": 196,
+          "printCount": 114,
           "ratingCount": 22,
           "byPrinter": {
             "P2S": {
@@ -5470,8 +5470,8 @@ window.CATALOG_DATA = {
             "printTime": "47.4 h",
             "weight": "1846 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 194,
-            "printCount": 113,
+            "downloadCount": 196,
+            "printCount": 114,
             "ratingCount": 22,
             "byPrinter": {
               "P2S": {
@@ -5623,9 +5623,9 @@ window.CATALOG_DATA = {
             "printTime": "49.2 h",
             "weight": "1649 g",
             "difficulty": "5.0 / 5",
-            "downloadCount": 6948,
-            "printCount": 3712,
-            "ratingCount": 436,
+            "downloadCount": 6961,
+            "printCount": 3723,
+            "ratingCount": 437,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -5777,7 +5777,7 @@ window.CATALOG_DATA = {
             "printTime": "0.5 h",
             "weight": "8 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 36,
+            "downloadCount": 37,
             "printCount": 2,
             "ratingCount": 1,
             "byPrinter": {
@@ -6091,8 +6091,8 @@ window.CATALOG_DATA = {
             "printTime": "49.8 h",
             "weight": "1666 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 474,
-            "printCount": 241,
+            "downloadCount": 476,
+            "printCount": 242,
             "ratingCount": 21,
             "byPrinter": {
               "P2S": {
@@ -6244,8 +6244,8 @@ window.CATALOG_DATA = {
             "printTime": "48.7 h",
             "weight": "1627 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 11,
-            "printCount": 10,
+            "downloadCount": 13,
+            "printCount": 11,
             "ratingCount": 1,
             "byPrinter": {
               "P2S": {
@@ -6373,54 +6373,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40988815556744&modelId=3043821"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40988815556744&modelId=3043821"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3043821"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3043821"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3043821"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3043821"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3043821"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3043821"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40475106738312&modelId=3043821"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40475106738312&modelId=3043821"
           }
         ],
         "attachments": [
@@ -6444,7 +6444,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 1388
+        "commentCount": 1390
       },
       "caseFile": "012",
       "specimenLabel": "3 FOOT ALIEN OBSERVER"
@@ -6462,9 +6462,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3067591-them-1947-disclosure-alien-greys-the-abductor",
       "stats": {
         "likes": 540,
-        "boosts": 1342,
-        "downloads": 678,
-        "prints": 306
+        "boosts": 1346,
+        "downloads": 685,
+        "prints": 307
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-disclosure-alien-greys-the-abductor/",
@@ -6514,8 +6514,8 @@ window.CATALOG_DATA = {
           "printTime": "8.9 h",
           "weight": "232 g",
           "difficulty": "4.8 / 5",
-          "downloadCount": 788,
-          "printCount": 288,
+          "downloadCount": 793,
+          "printCount": 289,
           "ratingCount": 31,
           "byPrinter": {
             "P2S": {
@@ -6668,8 +6668,8 @@ window.CATALOG_DATA = {
             "printTime": "8.9 h",
             "weight": "232 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 788,
-            "printCount": 288,
+            "downloadCount": 793,
+            "printCount": 289,
             "ratingCount": 31,
             "byPrinter": {
               "P2S": {
@@ -6950,94 +6950,94 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3067591"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40988815556744&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40988815556744&modelId=3067591"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/f19847c3b512400588d34b27434a01ad/pla_basic_dark_gray.jpg",
+            "image": "",
             "colorOptions": [
-              "Dark Gray (10105)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844629008520&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844629008520&modelId=3067591"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3067591"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=40475106738312&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=40475106738312&modelId=3067591"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3067591"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/62abf450b2a743a88c4108f520d44a23/697ef5c2066bf49f4df46a227b1a93c1_f2cca2e1-43ba-4d4d-b20c-832cfa099659.png",
+            "image": "",
             "colorOptions": [
-              "Glow Blue (15600)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487826568&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487826568&modelId=3067591"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/712a995a9cf94a76b1ec22d5c06378fb/6fdaecdc33b9371fb7c326d4bd52932b.png",
+            "image": "",
             "colorOptions": [
-              "Glow Yellow (15400)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487924872&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487924872&modelId=3067591"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3067591"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3067591"
           }
         ],
         "attachments": [
@@ -7049,7 +7049,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 51
+        "commentCount": 52
       },
       "caseFile": "013",
       "specimenLabel": "DISCLOSURE ALIEN GREYS THE ABDUCTOR"
@@ -7067,8 +7067,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3073830-the-intimidator-them-1947-disclosure-alien-greys",
       "stats": {
         "likes": 398,
-        "boosts": 967,
-        "downloads": 776,
+        "boosts": 970,
+        "downloads": 778,
         "prints": 549
       },
       "buyHref": null,
@@ -7123,7 +7123,7 @@ window.CATALOG_DATA = {
           "printTime": "10.0 h",
           "weight": "207 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 810,
+          "downloadCount": 812,
           "printCount": 241,
           "ratingCount": 32,
           "byPrinter": {
@@ -7277,7 +7277,7 @@ window.CATALOG_DATA = {
             "printTime": "10.0 h",
             "weight": "207 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 810,
+            "downloadCount": 812,
             "printCount": 241,
             "ratingCount": 32,
             "byPrinter": {
@@ -7712,44 +7712,44 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3073830"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3073830"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3073830"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3073830"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3073830"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3073830"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3073830"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3073830"
           }
         ],
         "attachments": [],
@@ -7771,10 +7771,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3090735-3-foot-series-alien-leader-them-1947-alien-greys",
       "stats": {
-        "likes": 3140,
-        "boosts": 8022,
-        "downloads": 5074,
-        "prints": 3252
+        "likes": 3159,
+        "boosts": 8075,
+        "downloads": 5120,
+        "prints": 3269
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-series-alien-leader-them-1947-alien-greys/",
@@ -7819,9 +7819,9 @@ window.CATALOG_DATA = {
           "printTime": "36.5 h",
           "weight": "1439 g",
           "difficulty": "5.0 / 5",
-          "downloadCount": 5164,
-          "printCount": 2117,
-          "ratingCount": 257,
+          "downloadCount": 5190,
+          "printCount": 2127,
+          "ratingCount": 259,
           "byPrinter": {
             "P2S": {
               "buildPlates": 12,
@@ -7928,9 +7928,9 @@ window.CATALOG_DATA = {
             "printTime": "36.5 h",
             "weight": "1439 g",
             "difficulty": "5.0 / 5",
-            "downloadCount": 5164,
-            "printCount": 2117,
-            "ratingCount": 257,
+            "downloadCount": 5190,
+            "printCount": 2127,
+            "ratingCount": 259,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -8041,9 +8041,9 @@ window.CATALOG_DATA = {
             "printTime": "36.2 h",
             "weight": "1410 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 1500,
-            "printCount": 1062,
-            "ratingCount": 125,
+            "downloadCount": 1508,
+            "printCount": 1066,
+            "ratingCount": 126,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -8180,7 +8180,7 @@ window.CATALOG_DATA = {
             "printTime": "185.2 h",
             "weight": "2377 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 26,
+            "downloadCount": 27,
             "printCount": 0,
             "ratingCount": 0,
             "byPrinter": {
@@ -8221,8 +8221,8 @@ window.CATALOG_DATA = {
             "printTime": "47.6 h",
             "weight": "2267 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 60,
-            "printCount": 26,
+            "downloadCount": 61,
+            "printCount": 27,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -8365,8 +8365,8 @@ window.CATALOG_DATA = {
             "printTime": "41.0 h",
             "weight": "1429 g",
             "difficulty": "3.7 / 5",
-            "downloadCount": 56,
-            "printCount": 30,
+            "downloadCount": 59,
+            "printCount": 32,
             "ratingCount": 4,
             "byPrinter": {
               "A2L": {
@@ -8422,34 +8422,34 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3090735"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3090735"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3090735"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3090735"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3090735"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3090735"
           }
         ],
         "attachments": [
@@ -8461,7 +8461,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 774
+        "commentCount": 780
       },
       "caseFile": "015",
       "specimenLabel": "3 FOOT SERIES ALIEN LEADER ALIEN GREYS"
@@ -8480,7 +8480,7 @@ window.CATALOG_DATA = {
       "stats": {
         "likes": 57,
         "boosts": 106,
-        "downloads": 41,
+        "downloads": 42,
         "prints": 13
       },
       "buyHref": "https://makerworld.com/en/models/3103043-shotgun-slugo-bullet-buddy"
@@ -8497,10 +8497,10 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3105620-shotgon-bucky-bullet-buddy",
       "stats": {
-        "likes": 41,
+        "likes": 42,
         "boosts": 107,
-        "downloads": 50,
-        "prints": 40
+        "downloads": 51,
+        "prints": 41
       },
       "buyHref": "https://makerworld.com/en/models/3105620-shotgon-bucky-bullet-buddy"
     },
@@ -8516,7 +8516,7 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3109917-a-c-pete-bullet-buddy-fmj",
       "stats": {
-        "likes": 18,
+        "likes": 19,
         "boosts": 36,
         "downloads": 15,
         "prints": 4
@@ -8535,10 +8535,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3126566-medical-scientist-3-foot-experimenting-alien-grey",
       "stats": {
-        "likes": 1021,
-        "boosts": 2601,
-        "downloads": 1855,
-        "prints": 1451
+        "likes": 1027,
+        "boosts": 2621,
+        "downloads": 1873,
+        "prints": 1462
       },
       "buyHref": null,
       "href": "/files/prints/medical-scientist-3-foot-experimenting-alien-grey/",
@@ -8595,9 +8595,9 @@ window.CATALOG_DATA = {
           "printTime": "46.9 h",
           "weight": "1971 g",
           "difficulty": "4.9 / 5",
-          "downloadCount": 2456,
-          "printCount": 1302,
-          "ratingCount": 134,
+          "downloadCount": 2470,
+          "printCount": 1313,
+          "ratingCount": 136,
           "byPrinter": {
             "P2S": {
               "buildPlates": 11,
@@ -8749,9 +8749,9 @@ window.CATALOG_DATA = {
             "printTime": "46.9 h",
             "weight": "1971 g",
             "difficulty": "4.9 / 5",
-            "downloadCount": 2456,
-            "printCount": 1302,
-            "ratingCount": 134,
+            "downloadCount": 2470,
+            "printCount": 1313,
+            "ratingCount": 136,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 11,
@@ -8902,9 +8902,9 @@ window.CATALOG_DATA = {
             "printTime": "39.8 h",
             "weight": "1848 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 179,
+            "downloadCount": 180,
             "printCount": 148,
-            "ratingCount": 21,
+            "ratingCount": 23,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 12,
@@ -9031,44 +9031,44 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3126566"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3126566"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3126566"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3126566"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3126566"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3126566"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3126566"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3126566"
           }
         ],
         "attachments": [
@@ -9080,7 +9080,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 347
+        "commentCount": 354
       },
       "caseFile": "016",
       "specimenLabel": "MEDICAL SCIENTIST 3 FOOT EXPERIMENTING ALIEN GREY"
@@ -9097,9 +9097,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3149588-the-traveler-them-1947-alien-greys-multi-sizes",
       "stats": {
-        "likes": 631,
-        "boosts": 1455,
-        "downloads": 1032,
+        "likes": 632,
+        "boosts": 1458,
+        "downloads": 1039,
         "prints": 769
       },
       "buyHref": null,
@@ -9150,7 +9150,7 @@ window.CATALOG_DATA = {
           "printTime": "4.1 h",
           "weight": "112 g",
           "difficulty": "4.6 / 5",
-          "downloadCount": 221,
+          "downloadCount": 222,
           "printCount": 121,
           "ratingCount": 18,
           "byPrinter": {
@@ -9304,7 +9304,7 @@ window.CATALOG_DATA = {
             "printTime": "4.1 h",
             "weight": "112 g",
             "difficulty": "4.6 / 5",
-            "downloadCount": 221,
+            "downloadCount": 222,
             "printCount": 121,
             "ratingCount": 18,
             "byPrinter": {
@@ -9456,7 +9456,7 @@ window.CATALOG_DATA = {
             "printTime": "38.1 h",
             "weight": "1559 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 834,
+            "downloadCount": 836,
             "printCount": 266,
             "ratingCount": 41,
             "byPrinter": {
@@ -9597,7 +9597,7 @@ window.CATALOG_DATA = {
             "printTime": "52.3 h",
             "weight": "2251 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 68,
+            "downloadCount": 69,
             "printCount": 100,
             "ratingCount": 41,
             "byPrinter": {
@@ -9718,9 +9718,9 @@ window.CATALOG_DATA = {
             "printTime": "45.2 h",
             "weight": "1621 g",
             "difficulty": "4.8 / 5",
-            "downloadCount": 391,
+            "downloadCount": 393,
             "printCount": 282,
-            "ratingCount": 42,
+            "ratingCount": 43,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 9,
@@ -10063,24 +10063,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3149588"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3149588"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 4,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3149588"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3149588"
           }
         ],
         "attachments": [
@@ -10092,7 +10092,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 313
+        "commentCount": 314
       },
       "caseFile": "017",
       "specimenLabel": "THE TRAVELER ALIEN GREYS MULTI SIZES"
@@ -10111,7 +10111,7 @@ window.CATALOG_DATA = {
       "stats": {
         "likes": 39,
         "boosts": 76,
-        "downloads": 17,
+        "downloads": 18,
         "prints": 15
       },
       "buyHref": null,
@@ -10163,7 +10163,7 @@ window.CATALOG_DATA = {
           "printTime": "7.4 h",
           "weight": "154 g",
           "difficulty": "3.5 / 5",
-          "downloadCount": 42,
+          "downloadCount": 43,
           "printCount": 15,
           "ratingCount": 3,
           "byPrinter": {
@@ -10317,7 +10317,7 @@ window.CATALOG_DATA = {
             "printTime": "7.4 h",
             "weight": "154 g",
             "difficulty": "3.5 / 5",
-            "downloadCount": 42,
+            "downloadCount": 43,
             "printCount": 15,
             "ratingCount": 3,
             "byPrinter": {
@@ -10509,34 +10509,34 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3166617"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3166617"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3166617"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3166617"
           },
           {
-            "name": "PLA Matte",
+            "name": "pla-matte",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/1f628abee56742aba4d870cad67a1110/7_fea42c37-c6dc-4588-8778-162cf2ee8ab4.jpg",
+            "image": "",
             "colorOptions": [
-              "Bone White (11103)"
+              "Standard"
             ],
-            "priceFrom": "$10.39",
-            "url": "https://us.store.bambulab.com/products/pla-matte?skr=yes&id=43292383936648&modelId=3166617"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-matte?id=43292383936648&modelId=3166617"
           }
         ],
         "attachments": [],
@@ -10558,10 +10558,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3180528-5-foot-leader-them-1947-alien-greys",
       "stats": {
-        "likes": 359,
-        "boosts": 850,
-        "downloads": 685,
-        "prints": 290
+        "likes": 361,
+        "boosts": 859,
+        "downloads": 692,
+        "prints": 293
       },
       "buyHref": null,
       "href": "/files/prints/5-foot-leader-them-1947-alien-greys/",
@@ -10615,8 +10615,8 @@ window.CATALOG_DATA = {
           "printTime": "142.5 h",
           "weight": "4966 g",
           "difficulty": "4.5 / 5",
-          "downloadCount": 512,
-          "printCount": 136,
+          "downloadCount": 518,
+          "printCount": 137,
           "ratingCount": 13,
           "byPrinter": {
             "P2S": {
@@ -10742,8 +10742,8 @@ window.CATALOG_DATA = {
             "printTime": "142.5 h",
             "weight": "4966 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 512,
-            "printCount": 136,
+            "downloadCount": 518,
+            "printCount": 137,
             "ratingCount": 13,
             "byPrinter": {
               "P2S": {
@@ -10862,8 +10862,8 @@ window.CATALOG_DATA = {
             "printTime": "95.0 h",
             "weight": "3803 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 249,
-            "printCount": 84,
+            "downloadCount": 250,
+            "printCount": 85,
             "ratingCount": 12,
             "byPrinter": {
               "A2L": {
@@ -10943,8 +10943,8 @@ window.CATALOG_DATA = {
             "printTime": "143.7 h",
             "weight": "4715 g",
             "difficulty": "4.1 / 5",
-            "downloadCount": 175,
-            "printCount": 75,
+            "downloadCount": 177,
+            "printCount": 76,
             "ratingCount": 6,
             "byPrinter": {
               "P2S": {
@@ -11087,7 +11087,7 @@ window.CATALOG_DATA = {
             "printTime": "79.7 h",
             "weight": "3393 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 1,
+            "downloadCount": 2,
             "printCount": 1,
             "ratingCount": 1,
             "byPrinter": {
@@ -11145,7 +11145,7 @@ window.CATALOG_DATA = {
         "bom": [],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 112
+        "commentCount": 116
       },
       "caseFile": "019",
       "specimenLabel": "5 FOOT LEADER ALIEN GREYS"
@@ -11162,9 +11162,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3195349-3-foot-night-crawler-them-1947-alien-greys",
       "stats": {
-        "likes": 252,
-        "boosts": 668,
-        "downloads": 507,
+        "likes": 253,
+        "boosts": 673,
+        "downloads": 509,
         "prints": 403
       },
       "buyHref": null,
@@ -11211,7 +11211,7 @@ window.CATALOG_DATA = {
           "printTime": "53.3 h",
           "weight": "1676 g",
           "difficulty": "4.5 / 5",
-          "downloadCount": 889,
+          "downloadCount": 890,
           "printCount": 369,
           "ratingCount": 31,
           "byPrinter": {
@@ -11332,8 +11332,8 @@ window.CATALOG_DATA = {
               "layerHeight": "0.2",
               "walls": "2",
               "infill": "4%",
-              "printTime": "53.3 h",
-              "weight": "1676 g"
+              "printTime": "44.8 h",
+              "weight": "1565 g"
             }
           }
         },
@@ -11365,7 +11365,7 @@ window.CATALOG_DATA = {
             "printTime": "53.3 h",
             "weight": "1676 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 889,
+            "downloadCount": 890,
             "printCount": 369,
             "ratingCount": 31,
             "byPrinter": {
@@ -11486,8 +11486,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "53.3 h",
-                "weight": "1676 g"
+                "printTime": "44.8 h",
+                "weight": "1565 g"
               }
             }
           },
@@ -11518,7 +11518,7 @@ window.CATALOG_DATA = {
             "printTime": "53.5 h",
             "weight": "1660 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 88,
+            "downloadCount": 89,
             "printCount": 34,
             "ratingCount": 1,
             "byPrinter": {
@@ -11575,8 +11575,8 @@ window.CATALOG_DATA = {
                 "layerHeight": "0.2",
                 "walls": "2",
                 "infill": "4%",
-                "printTime": "53.5 h",
-                "weight": "1660 g"
+                "printTime": "47.1 h",
+                "weight": "1591 g"
               },
               "H2D Pro": {
                 "buildPlates": 8,
@@ -11647,54 +11647,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3195349"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3195349"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3195349"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3195349"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/f19847c3b512400588d34b27434a01ad/pla_basic_dark_gray.jpg",
+            "image": "",
             "colorOptions": [
-              "Dark Gray (10105)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844629008520&modelId=3195349"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844629008520&modelId=3195349"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3195349"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3195349"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3195349"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3195349"
           }
         ],
         "attachments": [],
@@ -11717,9 +11717,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3200946-one-hit-wonder-them-1947-alien-greys-3-foot-and-10",
       "stats": {
         "likes": 272,
-        "boosts": 642,
-        "downloads": 429,
-        "prints": 310
+        "boosts": 645,
+        "downloads": 435,
+        "prints": 311
       },
       "buyHref": null,
       "href": "/files/prints/one-hit-wonder-them-1947-alien-greys-3-foot-and-10/",
@@ -11769,8 +11769,8 @@ window.CATALOG_DATA = {
           "printTime": "43.4 h",
           "weight": "1365 g",
           "difficulty": "4.7 / 5",
-          "downloadCount": 626,
-          "printCount": 235,
+          "downloadCount": 630,
+          "printCount": 236,
           "ratingCount": 23,
           "byPrinter": {
             "P2S": {
@@ -11923,8 +11923,8 @@ window.CATALOG_DATA = {
             "printTime": "43.4 h",
             "weight": "1365 g",
             "difficulty": "4.7 / 5",
-            "downloadCount": 626,
-            "printCount": 235,
+            "downloadCount": 630,
+            "printCount": 236,
             "ratingCount": 23,
             "byPrinter": {
               "P2S": {
@@ -12073,7 +12073,7 @@ window.CATALOG_DATA = {
             "printTime": "8.4 h",
             "weight": "219 g",
             "difficulty": "4.3 / 5",
-            "downloadCount": 186,
+            "downloadCount": 187,
             "printCount": 74,
             "ratingCount": 9,
             "byPrinter": {
@@ -12203,7 +12203,7 @@ window.CATALOG_DATA = {
             "printTime": "0.8 h",
             "weight": "18 g",
             "difficulty": "3.5 / 5",
-            "downloadCount": 30,
+            "downloadCount": 31,
             "printCount": 1,
             "ratingCount": 3,
             "byPrinter": {
@@ -12340,54 +12340,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/b852ee64945540208e55b588ee6e8e26/e40cbbf6e7fed96557d8e2be99e4b9cf_874f9392-3fe3-4c65-87cc-91b158674eb3.png",
+            "image": "",
             "colorOptions": [
-              "Glow Orange (15300)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487793800&modelId=3200946"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487793800&modelId=3200946"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3200946"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3200946"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/9c0843dc40074977a1243d7d9bb9099f/GRAY.png",
+            "image": "",
             "colorOptions": [
-              "Gray(30107)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864299&modelId=3200946"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864299&modelId=3200946"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/9ce3105406e7462e89d0b156807aceb2/WHITE.png",
+            "image": "",
             "colorOptions": [
-              "White(30106)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864287&modelId=3200946"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864287&modelId=3200946"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/07333e2d8fdc4ffeb69193e6e0d68244/Black.png",
+            "image": "",
             "colorOptions": [
-              "Black(30105)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864275&modelId=3200946"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864275&modelId=3200946"
           }
         ],
         "attachments": [],
@@ -12409,10 +12409,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3259272-the-descender-them-1947-alien-greys-spaceship",
       "stats": {
-        "likes": 429,
-        "boosts": 1035,
-        "downloads": 518,
-        "prints": 132
+        "likes": 435,
+        "boosts": 1052,
+        "downloads": 535,
+        "prints": 135
       },
       "buyHref": null,
       "href": "/files/prints/the-descender-them-1947-alien-greys-spaceship/",
@@ -12464,7 +12464,7 @@ window.CATALOG_DATA = {
           "printTime": "44.8 h",
           "weight": "893 g",
           "difficulty": "3.9 / 5",
-          "downloadCount": 201,
+          "downloadCount": 203,
           "printCount": 16,
           "ratingCount": 5,
           "byPrinter": {
@@ -12573,7 +12573,7 @@ window.CATALOG_DATA = {
             "printTime": "44.8 h",
             "weight": "893 g",
             "difficulty": "3.9 / 5",
-            "downloadCount": 201,
+            "downloadCount": 203,
             "printCount": 16,
             "ratingCount": 5,
             "byPrinter": {
@@ -12686,8 +12686,8 @@ window.CATALOG_DATA = {
             "printTime": "27.4 h",
             "weight": "669 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 336,
-            "printCount": 79,
+            "downloadCount": 348,
+            "printCount": 81,
             "ratingCount": 9,
             "byPrinter": {
               "P2S": {
@@ -12831,7 +12831,7 @@ window.CATALOG_DATA = {
             "weight": "1014 g",
             "difficulty": "0.0 / 5",
             "downloadCount": 57,
-            "printCount": 12,
+            "printCount": 13,
             "ratingCount": 0,
             "byPrinter": {
               "A2L": {
@@ -13040,34 +13040,34 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3259272"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3259272"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3259272"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3259272"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3259272"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3259272"
           }
         ],
         "attachments": [
@@ -13096,10 +13096,10 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3259500-4500-style-carburetor-dust-cover-compat-dominator",
       "stats": {
-        "likes": 10,
-        "boosts": 24,
-        "downloads": 25,
-        "prints": 16
+        "likes": 11,
+        "boosts": 25,
+        "downloads": 26,
+        "prints": 17
       },
       "buyHref": "https://makerworld.com/en/models/3259500-4500-style-carburetor-dust-cover-compat-dominator"
     },
@@ -13115,9 +13115,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3288211-baby-roz-them-1947-alien-greys",
       "stats": {
-        "likes": 128,
-        "boosts": 306,
-        "downloads": 196,
+        "likes": 130,
+        "boosts": 311,
+        "downloads": 197,
         "prints": 149
       },
       "buyHref": null,
@@ -13658,10 +13658,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "20.6 h",
             "weight": "755 g",
-            "difficulty": "0.0 / 5",
-            "downloadCount": 11,
+            "difficulty": "2.1 / 5",
+            "downloadCount": 12,
             "printCount": 8,
-            "ratingCount": 0,
+            "ratingCount": 1,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -13788,14 +13788,14 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3288211"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3288211"
           }
         ],
         "attachments": [
@@ -13807,7 +13807,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 26
+        "commentCount": 27
       },
       "caseFile": "023",
       "specimenLabel": "BABY ROZ ALIEN GREYS"
@@ -13824,10 +13824,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3309255-inflight-ufo-them-1947-alien-greys-flying-saucer",
       "stats": {
-        "likes": 164,
-        "boosts": 416,
-        "downloads": 230,
-        "prints": 47
+        "likes": 166,
+        "boosts": 422,
+        "downloads": 233,
+        "prints": 48
       },
       "buyHref": null,
       "href": "/files/prints/inflight-ufo-them-1947-alien-greys-flying-saucer/",
@@ -13877,8 +13877,8 @@ window.CATALOG_DATA = {
           "printTime": "24.8 h",
           "weight": "782 g",
           "difficulty": "3.0 / 5",
-          "downloadCount": 280,
-          "printCount": 34,
+          "downloadCount": 282,
+          "printCount": 35,
           "ratingCount": 2,
           "byPrinter": {
             "P2S": {
@@ -14031,8 +14031,8 @@ window.CATALOG_DATA = {
             "printTime": "24.8 h",
             "weight": "782 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 280,
-            "printCount": 34,
+            "downloadCount": 282,
+            "printCount": 35,
             "ratingCount": 2,
             "byPrinter": {
               "P2S": {
@@ -14256,7 +14256,7 @@ window.CATALOG_DATA = {
             "printTime": "45.5 h",
             "weight": "793 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 43,
+            "downloadCount": 44,
             "printCount": 2,
             "ratingCount": 1,
             "byPrinter": {
@@ -14385,44 +14385,44 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3309255"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3309255"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3309255"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3309255"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/62abf450b2a743a88c4108f520d44a23/697ef5c2066bf49f4df46a227b1a93c1_f2cca2e1-43ba-4d4d-b20c-832cfa099659.png",
+            "image": "",
             "colorOptions": [
-              "Glow Blue (15600)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487826568&modelId=3309255"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487826568&modelId=3309255"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3309255"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3309255"
           }
         ],
         "attachments": [],
@@ -14445,8 +14445,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3315805-3-foot-series-the-abductor-1947-them-alien-greys",
       "stats": {
         "likes": 149,
-        "boosts": 329,
-        "downloads": 226,
+        "boosts": 332,
+        "downloads": 227,
         "prints": 83
       },
       "buyHref": null,
@@ -14504,7 +14504,7 @@ window.CATALOG_DATA = {
           "printTime": "93.2 h",
           "weight": "2936 g",
           "difficulty": "3.5 / 5",
-          "downloadCount": 264,
+          "downloadCount": 265,
           "printCount": 80,
           "ratingCount": 3,
           "byPrinter": {
@@ -14658,7 +14658,7 @@ window.CATALOG_DATA = {
             "printTime": "93.2 h",
             "weight": "2936 g",
             "difficulty": "3.5 / 5",
-            "downloadCount": 264,
+            "downloadCount": 265,
             "printCount": 80,
             "ratingCount": 3,
             "byPrinter": {
@@ -14949,24 +14949,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3315805"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3315805"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3315805"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3315805"
           }
         ],
         "attachments": [],
@@ -14988,10 +14988,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3322032-the-tracker-them-1947-alien-greys-multiple-sizes",
       "stats": {
-        "likes": 340,
-        "boosts": 888,
-        "downloads": 592,
-        "prints": 310
+        "likes": 342,
+        "boosts": 903,
+        "downloads": 603,
+        "prints": 315
       },
       "buyHref": null,
       "href": "/files/prints/the-tracker-them-1947-alien-greys-multiple-sizes/",
@@ -15041,8 +15041,8 @@ window.CATALOG_DATA = {
           "printTime": "8.0 h",
           "weight": "180 g",
           "difficulty": "4.4 / 5",
-          "downloadCount": 246,
-          "printCount": 88,
+          "downloadCount": 250,
+          "printCount": 90,
           "ratingCount": 10,
           "byPrinter": {
             "P2S": {
@@ -15195,8 +15195,8 @@ window.CATALOG_DATA = {
             "printTime": "8.0 h",
             "weight": "180 g",
             "difficulty": "4.4 / 5",
-            "downloadCount": 246,
-            "printCount": 88,
+            "downloadCount": 250,
+            "printCount": 90,
             "ratingCount": 10,
             "byPrinter": {
               "P2S": {
@@ -15348,8 +15348,8 @@ window.CATALOG_DATA = {
             "printTime": "63.0 h",
             "weight": "2056 g",
             "difficulty": "4.5 / 5",
-            "downloadCount": 376,
-            "printCount": 193,
+            "downloadCount": 380,
+            "printCount": 196,
             "ratingCount": 14,
             "byPrinter": {
               "P2S": {
@@ -15654,7 +15654,7 @@ window.CATALOG_DATA = {
             "printTime": "131.4 h",
             "weight": "5753 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 55,
+            "downloadCount": 56,
             "printCount": 20,
             "ratingCount": 0,
             "byPrinter": {
@@ -15791,7 +15791,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 69
+        "commentCount": 71
       },
       "caseFile": "026",
       "specimenLabel": "THE TRACKER ALIEN GREYS MULTIPLE SIZES"
@@ -15809,9 +15809,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3360109-them-1947-desktop-light-wall-mount-light-led",
       "stats": {
         "likes": 17,
-        "boosts": 31,
-        "downloads": 8,
-        "prints": 2
+        "boosts": 32,
+        "downloads": 9,
+        "prints": 3
       },
       "buyHref": null,
       "href": "/files/prints/them-1947-desktop-light-wall-mount-light-led/",
@@ -15868,8 +15868,8 @@ window.CATALOG_DATA = {
           "printTime": "6.7 h",
           "weight": "261 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 10,
-          "printCount": 2,
+          "downloadCount": 11,
+          "printCount": 3,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -16022,8 +16022,8 @@ window.CATALOG_DATA = {
             "printTime": "6.7 h",
             "weight": "261 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 10,
-            "printCount": 2,
+            "downloadCount": 11,
+            "printCount": 3,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -16151,34 +16151,34 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9b993d99ef54581968a5711269f2be2/light_gray_25c0c41d-107b-4d05-96d1-3de1efb728d9.jpg",
+            "image": "",
             "colorOptions": [
-              "Light Gray (10104)"
+              "Standard"
             ],
-            "priceFrom": "$9.74",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=42844628975752&modelId=3360109"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=42844628975752&modelId=3360109"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3360109"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3360109"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3360109"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3360109"
           }
         ],
         "attachments": [],
@@ -16200,10 +16200,10 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3368540-case-knife-stand",
       "stats": {
-        "likes": 7,
+        "likes": 8,
         "boosts": 19,
-        "downloads": 12,
-        "prints": 8
+        "downloads": 13,
+        "prints": 9
       },
       "buyHref": "https://makerworld.com/en/models/3368540-case-knife-stand"
     },
@@ -16219,9 +16219,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3396796-3-foot-series-the-aggressor-them-1947-alien-greys",
       "stats": {
-        "likes": 89,
-        "boosts": 199,
-        "downloads": 117,
+        "likes": 90,
+        "boosts": 201,
+        "downloads": 121,
         "prints": 40
       },
       "buyHref": null,
@@ -16279,7 +16279,7 @@ window.CATALOG_DATA = {
           "printTime": "81.2 h",
           "weight": "2071 g",
           "difficulty": "3.0 / 5",
-          "downloadCount": 150,
+          "downloadCount": 154,
           "printCount": 40,
           "ratingCount": 2,
           "byPrinter": {
@@ -16433,7 +16433,7 @@ window.CATALOG_DATA = {
             "printTime": "81.2 h",
             "weight": "2071 g",
             "difficulty": "3.0 / 5",
-            "downloadCount": 150,
+            "downloadCount": 154,
             "printCount": 40,
             "ratingCount": 2,
             "byPrinter": {
@@ -16562,44 +16562,44 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3396796"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3396796"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3396796"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3396796"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/9c0843dc40074977a1243d7d9bb9099f/GRAY.png",
+            "image": "",
             "colorOptions": [
-              "Gray(30107)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864299&modelId=3396796"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864299&modelId=3396796"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/07333e2d8fdc4ffeb69193e6e0d68244/Black.png",
+            "image": "",
             "colorOptions": [
-              "Black(30105)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864275&modelId=3396796"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864275&modelId=3396796"
           }
         ],
         "attachments": [],
@@ -16622,9 +16622,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3441530-a-c-pierce-45-acp-hollow-point-bullet-buddy",
       "stats": {
         "likes": 12,
-        "boosts": 45,
-        "downloads": 14,
-        "prints": 8
+        "boosts": 46,
+        "downloads": 15,
+        "prints": 9
       },
       "buyHref": "https://makerworld.com/en/models/3441530-a-c-pierce-45-acp-hollow-point-bullet-buddy"
     },
@@ -16640,10 +16640,10 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3445910-dust-cover-to-fit-dewalt-20v-power-tools",
       "stats": {
-        "likes": 8,
-        "boosts": 21,
-        "downloads": 9,
-        "prints": 6
+        "likes": 9,
+        "boosts": 22,
+        "downloads": 12,
+        "prints": 8
       },
       "buyHref": "https://makerworld.com/en/models/3445910-dust-cover-to-fit-dewalt-20v-power-tools"
     },
@@ -16659,10 +16659,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3446108-3-foot-roswell-them-1947-alien-greys",
       "stats": {
-        "likes": 168,
-        "boosts": 399,
-        "downloads": 233,
-        "prints": 53
+        "likes": 170,
+        "boosts": 411,
+        "downloads": 237,
+        "prints": 54
       },
       "buyHref": null,
       "href": "/files/prints/3-foot-roswell-them-1947-alien-greys/",
@@ -16709,8 +16709,8 @@ window.CATALOG_DATA = {
           "printTime": "44.9 h",
           "weight": "1637 g",
           "difficulty": "4.2 / 5",
-          "downloadCount": 201,
-          "printCount": 53,
+          "downloadCount": 205,
+          "printCount": 54,
           "ratingCount": 7,
           "byPrinter": {
             "P2S": {
@@ -16836,8 +16836,8 @@ window.CATALOG_DATA = {
             "printTime": "44.9 h",
             "weight": "1637 g",
             "difficulty": "4.2 / 5",
-            "downloadCount": 201,
-            "printCount": 53,
+            "downloadCount": 205,
+            "printCount": 54,
             "ratingCount": 7,
             "byPrinter": {
               "P2S": {
@@ -16941,24 +16941,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3446108"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3446108"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3446108"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3446108"
           }
         ],
         "attachments": [
@@ -16987,10 +16987,10 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3450569-5-foot-the-observer-them-1947-alien-greys",
       "stats": {
-        "likes": 142,
-        "boosts": 347,
-        "downloads": 227,
-        "prints": 53
+        "likes": 148,
+        "boosts": 365,
+        "downloads": 236,
+        "prints": 59
       },
       "buyHref": null,
       "href": "/files/prints/5-foot-the-observer-them-1947-alien-greys/",
@@ -17047,8 +17047,8 @@ window.CATALOG_DATA = {
           "printTime": "127.3 h",
           "weight": "4837 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 144,
-          "printCount": 40,
+          "downloadCount": 152,
+          "printCount": 45,
           "ratingCount": 0,
           "byPrinter": {
             "P2S": {
@@ -17201,8 +17201,8 @@ window.CATALOG_DATA = {
             "printTime": "127.3 h",
             "weight": "4837 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 144,
-            "printCount": 40,
+            "downloadCount": 152,
+            "printCount": 45,
             "ratingCount": 0,
             "byPrinter": {
               "P2S": {
@@ -17345,8 +17345,8 @@ window.CATALOG_DATA = {
             "printTime": "61.1 h",
             "weight": "5001 g",
             "difficulty": "2.1 / 5",
-            "downloadCount": 83,
-            "printCount": 13,
+            "downloadCount": 84,
+            "printCount": 14,
             "ratingCount": 1,
             "byPrinter": {
               "A2L": {
@@ -17402,29 +17402,29 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/07333e2d8fdc4ffeb69193e6e0d68244/Black.png",
+            "image": "",
             "colorOptions": [
-              "Black(30105)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864275&modelId=3450569"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864275&modelId=3450569"
           },
           {
-            "name": "PETG Basic",
+            "name": "petg-basic",
             "quantity": 7,
-            "image": "https://store.bblcdn.com/s7/default/9c0843dc40074977a1243d7d9bb9099f/GRAY.png",
+            "image": "",
             "colorOptions": [
-              "Gray(30107)"
+              "Standard"
             ],
-            "priceFrom": "$11.04",
-            "url": "https://us.store.bambulab.com/products/petg-basic?skr=yes&id=703099511296864299&modelId=3450569"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/petg-basic?id=703099511296864299&modelId=3450569"
           }
         ],
         "attachments": [],
         "shareCount": 0,
-        "commentCount": 7
+        "commentCount": 8
       },
       "caseFile": "030",
       "specimenLabel": "5 FOOT THE OBSERVER ALIEN GREYS"
@@ -17442,7 +17442,7 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3538408-them-1947-alien-greys-cup",
       "stats": {
         "likes": 46,
-        "boosts": 114,
+        "boosts": 118,
         "downloads": 34,
         "prints": 9
       },
@@ -17783,24 +17783,24 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3538408"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3538408"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3538408"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3538408"
           }
         ],
         "attachments": [],
@@ -17822,8 +17822,8 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3561212-sears-lantern-cooler-retro-logo-led-light",
       "stats": {
-        "likes": 6,
-        "boosts": 6,
+        "likes": 7,
+        "boosts": 7,
         "downloads": 0,
         "prints": 1
       },
@@ -17841,8 +17841,8 @@ window.CATALOG_DATA = {
       "vault": "declassified",
       "makerWorldUrl": "https://makerworld.com/en/models/3574984-coleman-lantern-led-wall-light",
       "stats": {
-        "likes": 8,
-        "boosts": 3,
+        "likes": 9,
+        "boosts": 5,
         "downloads": 4,
         "prints": 1
       },
@@ -18078,9 +18078,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3646279-them-1947-alien-greys-christmas-ornament-ufo",
       "stats": {
-        "likes": 63,
-        "boosts": 149,
-        "downloads": 65,
+        "likes": 65,
+        "boosts": 168,
+        "downloads": 71,
         "prints": 10
       },
       "buyHref": null,
@@ -18131,10 +18131,10 @@ window.CATALOG_DATA = {
           "supports": null,
           "printTime": "10.3 h",
           "weight": "213 g",
-          "difficulty": "0.0 / 5",
-          "downloadCount": 65,
+          "difficulty": "2.1 / 5",
+          "downloadCount": 71,
           "printCount": 10,
-          "ratingCount": 0,
+          "ratingCount": 1,
           "byPrinter": {
             "P2S": {
               "buildPlates": 1,
@@ -18294,10 +18294,10 @@ window.CATALOG_DATA = {
             "supports": null,
             "printTime": "10.3 h",
             "weight": "213 g",
-            "difficulty": "0.0 / 5",
-            "downloadCount": 65,
+            "difficulty": "2.1 / 5",
+            "downloadCount": 71,
             "printCount": 10,
-            "ratingCount": 0,
+            "ratingCount": 1,
             "byPrinter": {
               "P2S": {
                 "buildPlates": 1,
@@ -18432,54 +18432,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3646279"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3646279"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/18de47bcc5d9405596014400afd8a661/PLA_Basic_White.jpg",
+            "image": "",
             "colorOptions": [
-              "Jade White (10100)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274687112&modelId=3646279"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274687112&modelId=3646279"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3646279"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3646279"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/c93d0a825f094387a61ba3d5ae0499c7/Red.jpg",
+            "image": "",
             "colorOptions": [
-              "Red (10200)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274621576&modelId=3646279"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274621576&modelId=3646279"
           },
           {
-            "name": "PLA Glow",
+            "name": "pla-glow",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/3ae3b1c1bd254058bf08b79f3ee815b3/PLA_Glow.jpg",
+            "image": "",
             "colorOptions": [
-              "Glow Green (15500)"
+              "Standard"
             ],
-            "priceFrom": "$16.24",
-            "url": "https://us.store.bambulab.com/products/pla-glow?skr=yes&id=41558487859336&modelId=3646279"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-glow?id=41558487859336&modelId=3646279"
           }
         ],
         "attachments": [
@@ -18491,7 +18491,7 @@ window.CATALOG_DATA = {
           }
         ],
         "shareCount": 0,
-        "commentCount": 7
+        "commentCount": 8
       },
       "caseFile": "033",
       "specimenLabel": "ALIEN GREYS CHRISTMAS ORNAMENT UFO"
@@ -18509,7 +18509,7 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3659422-santa-s-little-grey-stocking-them-1947-alien-greys",
       "stats": {
         "likes": 17,
-        "boosts": 31,
+        "boosts": 33,
         "downloads": 14,
         "prints": 2
       },
@@ -18844,44 +18844,44 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3659422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3659422"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/18de47bcc5d9405596014400afd8a661/PLA_Basic_White.jpg",
+            "image": "",
             "colorOptions": [
-              "Jade White (10100)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274687112&modelId=3659422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274687112&modelId=3659422"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3659422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3659422"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/c93d0a825f094387a61ba3d5ae0499c7/Red.jpg",
+            "image": "",
             "colorOptions": [
-              "Red (10200)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274621576&modelId=3659422"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274621576&modelId=3659422"
           }
         ],
         "attachments": [
@@ -18910,9 +18910,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3659699-frosty-and-the-little-grey-christmas-ornament-them",
       "stats": {
-        "likes": 19,
-        "boosts": 44,
-        "downloads": 15,
+        "likes": 21,
+        "boosts": 49,
+        "downloads": 16,
         "prints": 2
       },
       "buyHref": null,
@@ -18964,7 +18964,7 @@ window.CATALOG_DATA = {
           "printTime": "31.3 h",
           "weight": "502 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 15,
+          "downloadCount": 16,
           "printCount": 2,
           "ratingCount": 0,
           "byPrinter": {
@@ -19127,7 +19127,7 @@ window.CATALOG_DATA = {
             "printTime": "31.3 h",
             "weight": "502 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 15,
+            "downloadCount": 16,
             "printCount": 2,
             "ratingCount": 0,
             "byPrinter": {
@@ -19264,54 +19264,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3659699"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3659699"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/dd18e1115a7e444396617a3a884aa091/Bambu_Green.jpg",
+            "image": "",
             "colorOptions": [
-              "Bambu Green (10501)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41135419228296&modelId=3659699"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41135419228296&modelId=3659699"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/18de47bcc5d9405596014400afd8a661/PLA_Basic_White.jpg",
+            "image": "",
             "colorOptions": [
-              "Jade White (10100)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274687112&modelId=3659699"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274687112&modelId=3659699"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3659699"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3659699"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/c93d0a825f094387a61ba3d5ae0499c7/Red.jpg",
+            "image": "",
             "colorOptions": [
-              "Red (10200)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274621576&modelId=3659699"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274621576&modelId=3659699"
           }
         ],
         "attachments": [
@@ -19340,9 +19340,9 @@ window.CATALOG_DATA = {
       "vault": "classified",
       "makerWorldUrl": "https://makerworld.com/en/models/3664423-santa-s-little-helper-christmas-ornament-alien",
       "stats": {
-        "likes": 22,
-        "boosts": 59,
-        "downloads": 22,
+        "likes": 23,
+        "boosts": 62,
+        "downloads": 24,
         "prints": 1
       },
       "buyHref": null,
@@ -19392,7 +19392,7 @@ window.CATALOG_DATA = {
           "printTime": "4.6 h",
           "weight": "130 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 22,
+          "downloadCount": 24,
           "printCount": 1,
           "ratingCount": 0,
           "byPrinter": {
@@ -19537,7 +19537,7 @@ window.CATALOG_DATA = {
             "printTime": "4.6 h",
             "weight": "130 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 22,
+            "downloadCount": 24,
             "printCount": 1,
             "ratingCount": 0,
             "byPrinter": {
@@ -19658,54 +19658,54 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/87769b450c3741df8c6ea30506aca96f/PLA-Basic_Gray.png",
+            "image": "",
             "colorOptions": [
-              "Gray (10103)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41211562819720&modelId=3664423"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41211562819720&modelId=3664423"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/dd18e1115a7e444396617a3a884aa091/Bambu_Green.jpg",
+            "image": "",
             "colorOptions": [
-              "Bambu Green (10501)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41135419228296&modelId=3664423"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41135419228296&modelId=3664423"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/18de47bcc5d9405596014400afd8a661/PLA_Basic_White.jpg",
+            "image": "",
             "colorOptions": [
-              "Jade White (10100)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274687112&modelId=3664423"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274687112&modelId=3664423"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3664423"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3664423"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/c93d0a825f094387a61ba3d5ae0499c7/Red.jpg",
+            "image": "",
             "colorOptions": [
-              "Red (10200)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274621576&modelId=3664423"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274621576&modelId=3664423"
           }
         ],
         "attachments": [
@@ -19735,8 +19735,8 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3680691-iu-led-light-sign-256-x-256-build-plate-version",
       "stats": {
         "likes": 0,
-        "boosts": 4,
-        "downloads": 2,
+        "boosts": 8,
+        "downloads": 5,
         "prints": 1
       },
       "buyHref": null,
@@ -19778,7 +19778,7 @@ window.CATALOG_DATA = {
           "printTime": "5.4 h",
           "weight": "256 g",
           "difficulty": "0.0 / 5",
-          "downloadCount": 2,
+          "downloadCount": 5,
           "printCount": 1,
           "ratingCount": 0,
           "byPrinter": {
@@ -19851,7 +19851,7 @@ window.CATALOG_DATA = {
             "printTime": "5.4 h",
             "weight": "256 g",
             "difficulty": "0.0 / 5",
-            "downloadCount": 2,
+            "downloadCount": 5,
             "printCount": 1,
             "ratingCount": 0,
             "byPrinter": {
@@ -19908,34 +19908,34 @@ window.CATALOG_DATA = {
         ],
         "bom": [
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/d9f087ffd3ae4283893f8a07d6b7e42a/PLA-Basic_Black_e33768fd-c87a-4b2d-a3f7-0b3afc81f13f.png",
+            "image": "",
             "colorOptions": [
-              "Black (10101)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274654344&modelId=3680691"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274654344&modelId=3680691"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/18de47bcc5d9405596014400afd8a661/PLA_Basic_White.jpg",
+            "image": "",
             "colorOptions": [
-              "Jade White (10100)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274687112&modelId=3680691"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274687112&modelId=3680691"
           },
           {
-            "name": "PLA Basic",
+            "name": "pla-basic-filament",
             "quantity": 1,
-            "image": "https://store.bblcdn.com/s7/default/c93d0a825f094387a61ba3d5ae0499c7/Red.jpg",
+            "image": "",
             "colorOptions": [
-              "Red (10200)"
+              "Standard"
             ],
-            "priceFrom": "$11.69",
-            "url": "https://us.store.bambulab.com/products/pla-basic-filament?skr=yes&id=41078274621576&modelId=3680691"
+            "priceFrom": null,
+            "url": "https://store.bambulab.com/products/pla-basic-filament?id=41078274621576&modelId=3680691"
           }
         ],
         "attachments": [],
@@ -19958,9 +19958,9 @@ window.CATALOG_DATA = {
       "makerWorldUrl": "https://makerworld.com/en/models/3680753-iu-led-light-300-x-300-build-plate-version",
       "stats": {
         "likes": 1,
-        "boosts": 1,
-        "downloads": 1,
-        "prints": 0
+        "boosts": 2,
+        "downloads": 2,
+        "prints": 1
       },
       "buyHref": "https://makerworld.com/en/models/3680753-iu-led-light-300-x-300-build-plate-version"
     },
