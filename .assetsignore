@@ -1,6 +1,10 @@
 .git/
 .wrangler/
 node_modules/
+.docker/
+.jarvis-review/
+coin_work/
 _mw_detail_sample.json
+result.json
 *.md
 !README.md

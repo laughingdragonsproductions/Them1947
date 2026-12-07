@@ -13,9 +13,12 @@ const SKIP_DIRS = new Set([
   "node_modules",
   ".github",
   ".cursor",
+  ".docker",
+  ".jarvis-review",
+  "coin_work",
 ]);
 
-const SKIP_FILES = new Set(["_mw_detail_sample.json"]);
+const SKIP_FILES = new Set(["_mw_detail_sample.json", "result.json"]);
 
 function shouldSkip(name) {
   return SKIP_DIRS.has(name) || SKIP_FILES.has(name);
