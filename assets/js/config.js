@@ -27,18 +27,27 @@ window.SITE_CONFIG = {
   },
   /** Archive home (/) - single hero spotlight. */
   featuredReleaseHome: {
-    makerWorldId: 3680691,
-    pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
+    makerWorldId: 3763523,
+    pathSlug: "alien-probe-fidget-spinner-them-1947-ufo-wand",
     poster:
-      "/assets/catalog/classified/iu-led-light-sign-256-x-256-build-plate-version/gallery-01.png",
+      "/assets/catalog/classified/alien-probe-fidget-spinner-them-1947-ufo-wand/gallery-01.png",
     eyebrow: "New arrival",
     tagline:
-      "IU LED light sign for a 256 mm build plate - desk, wall, or workshop badge with THEM 1947 glow.",
+      "Alien Probe fidget spinner - UFO wand for desks, pockets, and the Grey-series shelf.",
     layout: "arrival",
   },
   /** Classified hub (/files/prints/) - newest drops only (capped). */
   featuredReleasesMax: 5,
   featuredReleases: [
+    {
+      makerWorldId: 3763523,
+      pathSlug: "alien-probe-fidget-spinner-them-1947-ufo-wand",
+      poster:
+        "/assets/catalog/classified/alien-probe-fidget-spinner-them-1947-ufo-wand/gallery-01.png",
+      eyebrow: "New arrival",
+      tagline:
+        "Alien Probe fidget spinner - UFO wand for desks, pockets, and the Grey-series shelf.",
+    },
     {
       makerWorldId: 3680691,
       pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
@@ -72,25 +81,16 @@ window.SITE_CONFIG = {
       eyebrow: "Holiday drop",
       tagline: "Santa's Little Grey stocking - hearth, mantle, or collector case accent.",
     },
-    {
-      makerWorldId: 3646279,
-      pathSlug: "them-1947-alien-greys-christmas-ornament-ufo",
-      poster:
-        "/assets/catalog/classified/them-1947-alien-greys-christmas-ornament-ufo/gallery-01.png",
-      eyebrow: "Holiday drop",
-      tagline:
-        "Christmas UFO ornament - glowing saucer Greys for shelves, workshops, and collectors.",
-    },
   ],
   /** Primary spotlight for landing easter eggs (matches featuredReleaseHome). */
   featuredRelease: {
-    makerWorldId: 3680691,
-    pathSlug: "iu-led-light-sign-256-x-256-build-plate-version",
+    makerWorldId: 3763523,
+    pathSlug: "alien-probe-fidget-spinner-them-1947-ufo-wand",
     poster:
-      "/assets/catalog/classified/iu-led-light-sign-256-x-256-build-plate-version/gallery-01.png",
+      "/assets/catalog/classified/alien-probe-fidget-spinner-them-1947-ufo-wand/gallery-01.png",
     eyebrow: "New arrival",
     tagline:
-      "IU LED light sign for a 256 mm build plate - desk, wall, or workshop badge with THEM 1947 glow.",
+      "Alien Probe fidget spinner - UFO wand for desks, pockets, and the Grey-series shelf.",
     layout: "arrival",
   },
   /** Lit Printz coozie companion - only shown on this case file. */
