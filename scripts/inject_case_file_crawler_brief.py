@@ -35,6 +35,27 @@ def clean_text(value: str) -> str:
     return text
 
 
+# Studio-written case stories. These replace MakerWorld listing paste on the page.
+ORIGINAL_STORIES: dict[str, str] = {
+    "alien-probe-fidget-spinner-them-1947-ufo-wand": " ".join(
+        [
+            "The Alien Probe fidget spinner is the first THEM 1947 object built to leave the shelf.",
+            "The standing Greys stay in the case. This one is a saucer you can spin, a short wand with a Grey head at the working end, and a desk toy that still reads as part of the disclosure set.",
+            "Laughing Dragons designed it as a pocket prop, not another statue. The disc is the spinner. The head is the probe. Hold the wand, flick the saucer, and the piece does the thing the big figures only imply: it moves.",
+            "The print is a five-plate multi-color job. Plan on roughly a day of machine time and about 345 grams of filament if you run the project as published.",
+            "Tree supports belong under the saucer rim and around the alien head. Those are the overhangs that fail if you trust auto supports and walk away. The body of the wand is the easy part.",
+            "Color is the point of the multi-color profile. A single-filament reprint still spins, but it loses the separation between hull, lights, and the Grey face.",
+            "Glow filament on the portholes is optional and worth it on a dark desk. Keep glow out of the bearing path if you add a hardware spinner; abrasive filament chews a metal bearing.",
+            "After the plates finish, clear the support nubs on the head before you judge the face. A Grey with support scars looks wounded. A light sand, then a wash in the eye sockets, is enough.",
+            "Do not scale the spinner down until you have printed it once at the project size. The head details and the saucer windows close up faster than the handle. Bigger is safer for a first copy. Smaller is a remix, not a first print.",
+            "On a shelf it sits with the three-foot crew as the tool they would carry, not as a second figure. On a desk it is the piece people actually pick up.",
+            "That is the studio note for case 038: a UFO you can fidget with, printed in the Grey-series colors, with the supports and the time budget written down so the next person does not rediscover them the hard way.",
+            "The files stay on MakerWorld. This page is the workroom account of how to print and where to put it, not a copy of the store listing.",
+        ]
+    ),
+}
+
+
 def expand_summary(item: dict, detail: dict, summary: str) -> str:
     name = item.get("name") or "this specimen"
     printers = ", ".join((detail.get("printProfile") or {}).get("printers") or [])[:120]
@@ -64,8 +85,12 @@ def build_brief(item: dict) -> str:
     detail = item.get("detail") or {}
     name = html.escape(item.get("name") or "Classified specimen")
     case_no = html.escape(str(detail.get("caseFile") or ""))
-    summary = clean_text(detail.get("summaryText") or item.get("blurb") or "")
-    summary = expand_summary(item, detail, summary)
+    slug = str(item.get("pathSlug") or item.get("slug") or "")
+    if slug in ORIGINAL_STORIES:
+        summary = ORIGINAL_STORIES[slug]
+    else:
+        summary = clean_text(detail.get("summaryText") or item.get("blurb") or "")
+        summary = expand_summary(item, detail, summary)
     features = [clean_text(f) for f in (detail.get("features") or []) if clean_text(f)]
     profile = detail.get("printProfile") or {}
     profile_bits = []
