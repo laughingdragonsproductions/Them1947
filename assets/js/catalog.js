@@ -205,7 +205,7 @@ function renderFeaturedCoozieRelease() {
 
   const purchaseUrl = coozie.purchaseUrl || window.SITE_CONFIG?.links?.litPrintzCoozie || "";
   const secondaryLink = purchaseUrl
-    ? `<a class="btn btn-ghost" href="${purchaseUrl}" target="_blank" rel="noopener">Get on Lit Printz</a>`
+    ? `<a class="btn btn-ghost" href="${purchaseUrl}" target="_blank" rel="noopener sponsored">Get on Lit Printz</a>`
     : "";
 
   return renderFeaturedReleaseCard({
